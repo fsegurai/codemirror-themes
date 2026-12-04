@@ -1,5 +1,6 @@
 import type { Extension } from '@codemirror/state';
 
+import type { ThemeDefinition } from '@fsegurai/codemirror-theme-core';
 import { defineTheme } from '@fsegurai/codemirror-theme-core';
 import { applyMergeRevertStyles, type IMergeRevertStyles } from './utils';
 
@@ -35,9 +36,13 @@ const tooltipBackground = '#1a1a1a',
 const addedBackground = '#00550060',
   removedBackground = '#55000060';
 
-const theme = defineTheme({
+/**
+ * Theme definition: the plain data highContrastDark is built from, exported so apps can read the palette directly
+ */
+const highContrastDarkDefinition: ThemeDefinition = {
   name: 'High Contrast Dark',
   dark: true,
+  pair: 'high-contrast-light',
   ui: {
     background: base00,
     foreground: base05,
@@ -209,7 +214,9 @@ const theme = defineTheme({
     deleted: { color: brightRed },
     changed: { color: brightYellow },
   },
-});
+};
+
+const theme = defineTheme(highContrastDarkDefinition);
 
 /**
  * Combined High Contrast Dark theme extension
@@ -221,4 +228,4 @@ const highContrastDark: Extension = theme.extension;
  */
 const highContrastDarkMergeStyles: IMergeRevertStyles = theme.mergeStyles;
 
-export { applyMergeRevertStyles, highContrastDark, highContrastDarkMergeStyles };
+export { applyMergeRevertStyles, highContrastDark, highContrastDarkDefinition, highContrastDarkMergeStyles };

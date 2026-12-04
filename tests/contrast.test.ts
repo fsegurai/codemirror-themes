@@ -12,8 +12,9 @@
 import { expect, test } from 'bun:test';
 import fs from 'node:fs';
 import path from 'node:path';
+import { contrastReport, type ThemeDefinition } from '../packages/core/src';
 import { loadAllThemes } from './support/themes';
-import { themeFailures } from './support/wcag';
+import { failuresOf } from './support/wcag';
 
 const baselinePath = path.join(import.meta.dir, 'contrast-baseline.json');
 
@@ -25,7 +26,7 @@ const keyOf = (failure: string) => failure.replace(/ \([\d.]+\)$/, '');
 const themes = await loadAllThemes();
 const actual: Failures = {};
 for (const theme of themes) {
-  const failures = themeFailures(theme.extension);
+  const failures = failuresOf(contrastReport(theme.module[`${theme.exportName}Definition`] as ThemeDefinition), 'text');
   if (failures.length > 0) actual[theme.id] = failures;
 }
 

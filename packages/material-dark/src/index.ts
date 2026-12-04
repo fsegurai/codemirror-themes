@@ -1,5 +1,6 @@
 import type { Extension } from '@codemirror/state';
 
+import type { ThemeDefinition } from '@fsegurai/codemirror-theme-core';
 import { defineTheme } from '@fsegurai/codemirror-theme-core';
 import { applyMergeRevertStyles, type IMergeRevertStyles } from './utils';
 
@@ -41,9 +42,13 @@ const highlightBackground = '#2d333b30', // Line highlight with transparency
 const addedBackground = '#1e3d2780', // Dark green with transparency for insertions
   removedBackground = '#4e282880'; // Dark red with transparency for deletions
 
-const theme = defineTheme({
+/**
+ * Theme definition: the plain data materialDark is built from, exported so apps can read the palette directly
+ */
+const materialDarkDefinition: ThemeDefinition = {
   name: 'Material Dark',
   dark: true,
+  pair: 'material-light',
   ui: {
     background: base00,
     foreground: base05,
@@ -208,7 +213,9 @@ const theme = defineTheme({
     deleted: { color: base08 },
     changed: { color: base0B },
   },
-});
+};
+
+const theme = defineTheme(materialDarkDefinition);
 
 /**
  * Combined Material Dark theme extension
@@ -220,4 +227,4 @@ const materialDark: Extension = theme.extension;
  */
 const materialDarkMergeStyles: IMergeRevertStyles = theme.mergeStyles;
 
-export { applyMergeRevertStyles, materialDark, materialDarkMergeStyles };
+export { applyMergeRevertStyles, materialDark, materialDarkDefinition, materialDarkMergeStyles };

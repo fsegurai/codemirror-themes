@@ -1,5 +1,6 @@
 import type { Extension } from '@codemirror/state';
 
+import type { ThemeDefinition } from '@fsegurai/codemirror-theme-core';
 import { defineTheme } from '@fsegurai/codemirror-theme-core';
 import { applyMergeRevertStyles, type IMergeRevertStyles } from './utils';
 
@@ -30,7 +31,10 @@ const darkBackground = '#21222c',
   activeLine = `${currentLine}26`, // Current Line at 15% so the selection stays visible on the active line
   gutterForeground = '#7f90c4'; // official Comment #6272a4
 
-const theme = defineTheme({
+/**
+ * Theme definition: the plain data dracula is built from, exported so apps can read the palette directly
+ */
+const draculaDefinition: ThemeDefinition = {
   name: 'Dracula',
   dark: true,
   ui: {
@@ -190,7 +194,9 @@ const theme = defineTheme({
     deleted: { color: red },
     changed: { color: orange },
   },
-});
+};
+
+const theme = defineTheme(draculaDefinition);
 
 /**
  * Combined Dracula theme extension
@@ -202,4 +208,4 @@ const dracula: Extension = theme.extension;
  */
 const draculaMergeStyles: IMergeRevertStyles = theme.mergeStyles;
 
-export { applyMergeRevertStyles, dracula, draculaMergeStyles };
+export { applyMergeRevertStyles, dracula, draculaDefinition, draculaMergeStyles };

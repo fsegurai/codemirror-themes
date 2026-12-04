@@ -1,5 +1,6 @@
 import type { Extension } from '@codemirror/state';
 
+import type { ThemeDefinition } from '@fsegurai/codemirror-theme-core';
 import { defineTheme } from '@fsegurai/codemirror-theme-core';
 import { applyMergeRevertStyles, type IMergeRevertStyles } from './utils';
 
@@ -40,9 +41,13 @@ const invalid = '#c50f0a', // Bright red for errors
 const addedBackground = '#85990020', // Solarized green with transparency for insertions
   removedBackground = '#dc322f20'; // Solarized red with transparency for deletions
 
-const theme = defineTheme({
+/**
+ * Theme definition: the plain data solarizedLight is built from, exported so apps can read the palette directly
+ */
+const solarizedLightDefinition: ThemeDefinition = {
   name: 'Solarized Light',
   dark: false,
+  pair: 'solarized-dark',
   ui: {
     background: base07,
     foreground: base00,
@@ -217,7 +222,9 @@ const theme = defineTheme({
     deleted: { color: base09 },
     changed: { color: base10 },
   },
-});
+};
+
+const theme = defineTheme(solarizedLightDefinition);
 
 /**
  * Combined Solarized Light theme extension
@@ -229,4 +236,4 @@ const solarizedLight: Extension = theme.extension;
  */
 const solarizedLightMergeStyles: IMergeRevertStyles = theme.mergeStyles;
 
-export { applyMergeRevertStyles, solarizedLight, solarizedLightMergeStyles };
+export { applyMergeRevertStyles, solarizedLight, solarizedLightDefinition, solarizedLightMergeStyles };

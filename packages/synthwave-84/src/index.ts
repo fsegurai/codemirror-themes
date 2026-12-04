@@ -1,5 +1,6 @@
 import type { Extension } from '@codemirror/state';
 
+import type { ThemeDefinition } from '@fsegurai/codemirror-theme-core';
 import { defineTheme } from '@fsegurai/codemirror-theme-core';
 import { applyMergeRevertStyles, type IMergeRevertStyles } from './utils';
 
@@ -37,7 +38,10 @@ const highlightBackground = '#2a213955',
 const addedBackground = '#72f1b830',
   removedBackground = '#fe445030';
 
-const theme = defineTheme({
+/**
+ * Theme definition: the plain data synthwave84 is built from, exported so apps can read the palette directly
+ */
+const synthwave84Definition: ThemeDefinition = {
   name: "Synthwave '84",
   dark: true,
   ui: {
@@ -206,7 +210,9 @@ const theme = defineTheme({
     deleted: { color: neonRed },
     changed: { color: neonYellow },
   },
-});
+};
+
+const theme = defineTheme(synthwave84Definition);
 
 /**
  * Combined Synthwave '84 theme extension
@@ -218,4 +224,4 @@ const synthwave84: Extension = theme.extension;
  */
 const synthwave84MergeStyles: IMergeRevertStyles = theme.mergeStyles;
 
-export { applyMergeRevertStyles, synthwave84, synthwave84MergeStyles };
+export { applyMergeRevertStyles, synthwave84, synthwave84Definition, synthwave84MergeStyles };

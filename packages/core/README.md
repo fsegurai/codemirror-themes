@@ -22,6 +22,7 @@ custom properties.
 
 - [Installation](#installation)
 - [defineTheme](#definetheme)
+- [contrastReport](#contrastreport)
 - [cssVariableTheme](#cssvariabletheme)
 	- [Options](#options)
 	- [Variables](#variables)
@@ -59,10 +60,40 @@ export const brandTheme = defineTheme(definition).extension;
 
 The source of any theme package (for example `packages/github-light/src/index.ts`) is a complete example.
 
-Exports: `defineTheme`, `cssVariableTheme`, `cssVariableNames`, `applyMergeRevertStyles`, `ROLE_PARENTS`,
-`SYNTAX_TAGS` and the types `ThemeDefinition`, `DefinedTheme`, `UiPalette`, `UiDeclarations`, `RoleStyle`,
+A definition may also name its light/dark counterpart with `pair` (the package folder name, e.g. `'github-light'` on
+`github-dark`). It is metadata and does not change the built theme. Every theme package exports its definition as
+`<name>Definition`; see the [repository README](../../README.md#theme-metadata).
+
+Exports: `defineTheme`, `contrastReport`, `CONTRAST_MINIMUMS`, `cssVariableTheme`, `cssVariableNames`,
+`applyMergeRevertStyles`, `ROLE_PARENTS`, `SYNTAX_TAGS` and the types `ContrastCheck`, `ContrastGroup`, `ThemeDefinition`, `DefinedTheme`, `UiPalette`, `UiDeclarations`, `RoleStyle`,
 `BaseSyntaxRoles`, `FineSyntaxRoles`, `SyntaxRole`, `SyntaxRoles`, `CssVariableThemeOptions`, `IMergeRevertStyles`.
 `@fsegurai/codemirror-theme-bundle` re-exports `defineTheme`, `cssVariableTheme`, `cssVariableNames` and the types.
+
+## contrastReport
+
+`contrastReport(definition)` measures the contrast of a palette and returns `{ pair, ratio, min, group }[]`. It is the
+code the repository tests run on every theme, so an app can check a custom or adjusted palette the same way: the
+palette passes when every entry has `ratio >= min`. Translucent colors are composited over the editor background.
+
+```typescript
+import { contrastReport } from '@fsegurai/codemirror-theme-core';
+
+const failures = contrastReport(myDefinition).filter((check) => check.ratio < check.min);
+// e.g. [{ pair: '#6a737d on active-line', ratio: 3.9, min: 4.5, group: 'text' }]
+```
+
+**Guarantees** (the same for all 33 themes; `CONTRAST_MINIMUMS` exports the numbers):
+
+| Group | Pairs | Minimum |
+|-------|-------|---------|
+| `text` | the editor foreground and every syntax color (comments, markers, links, strings, ...) on the background, the active line and the selection; gutter line numbers on the gutter | 4.5:1 (WCAG AA) |
+| `selection` | the selection on the editor background | 1.2:1 |
+| `selectionOnActiveLine` | the selection on the active line | 1.15:1 |
+| `ui` | cursor and matching bracket outline on the background and the active line; the current search match (fill or outline); the selection-match outline when it has no fill; the focus ring (2px or wider) | 3:1 (WCAG 1.4.11) |
+
+A pair the palette does not define (for example no cursor color) is reported with `ratio: 0`, so it fails visibly
+instead of being skipped. Pairs are named `<color> on <surface>` (surfaces: `background`, `active-line`, `selection`,
+`gutter`). The check builds the theme with `defineTheme`, so call it where CodeMirror is available (browser or Node).
 
 ## cssVariableTheme
 

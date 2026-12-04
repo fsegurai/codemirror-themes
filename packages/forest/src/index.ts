@@ -1,5 +1,6 @@
 import type { Extension } from '@codemirror/state';
 
+import type { ThemeDefinition } from '@fsegurai/codemirror-theme-core';
 import { defineTheme } from '@fsegurai/codemirror-theme-core';
 import { applyMergeRevertStyles, type IMergeRevertStyles } from './utils';
 
@@ -43,7 +44,10 @@ const activeBracketBg = '#2c5a3a80'; // Active bracket - forest green
 const addedBackground = '#28513a80', // Forest green with transparency for insertions
   removedBackground = '#763c3c70'; // Deep red with transparency for deletions
 
-const theme = defineTheme({
+/**
+ * Theme definition: the plain data forest is built from, exported so apps can read the palette directly
+ */
+const forestDefinition: ThemeDefinition = {
   name: 'Forest',
   dark: true,
   ui: {
@@ -209,7 +213,9 @@ const theme = defineTheme({
     deleted: { color: invalid },
     changed: { color: base09 },
   },
-});
+};
+
+const theme = defineTheme(forestDefinition);
 
 /**
  * Combined Forest theme extension
@@ -221,4 +227,4 @@ const forest: Extension = theme.extension;
  */
 const forestMergeStyles: IMergeRevertStyles = theme.mergeStyles;
 
-export { applyMergeRevertStyles, forest, forestMergeStyles };
+export { applyMergeRevertStyles, forest, forestDefinition, forestMergeStyles };

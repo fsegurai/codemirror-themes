@@ -7,6 +7,47 @@ to [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+No changes have been made yet.
+
+---
+
+## [6.33.0] - 2026-12-03
+
+Theme metadata for applications, an additive minor release: every theme package moves to the next minor version (most
+to `6.5.0`; `catppuccin-mocha`, `cobalt2`, `high-contrast-dark`, `high-contrast-light`, `material-ocean` and
+`synthwave-84` to `6.3.0`), `@fsegurai/codemirror-theme-core` to `6.1.0` and the bundle to `6.7.0`. Theme exports and
+generated styles are unchanged (the output snapshots of every theme still match); the existing exports keep their names
+and types.
+
+> **Release order:** publish `@fsegurai/codemirror-theme-core` before the theme packages and the bundle — they pin
+> `@fsegurai/codemirror-theme-core@6.1.0`, the first version that exports `contrastReport` and the `pair` type.
+
+### 🚀 Features
+
+- **Theme metadata** — each theme package exports `<name>Definition`, its plain-data `ThemeDefinition` (the same
+  object passed to `defineTheme`); the bundle exports `themeDefinitions` (keyed by package folder) and `themePairs`.
+  Importing only a theme extension still tree-shakes them away.
+- **`@fsegurai/codemirror-theme-core`** (and the bundle) — `contrastReport(definition)`, `CONTRAST_MINIMUMS` and the
+  `ContrastCheck` / `ContrastGroup` types: the same checks the repository's contrast tests run, so applications can
+  verify a custom or adjusted palette. Guarantees documented in the core README.
+- **Light/dark pairs** — `ThemeDefinition` gains an optional `pair` naming the counterpart theme, set on the nine
+  natural pairs (basic, catppuccin, github, gruvbox, high-contrast, material, solarized, tokyo-night, vscode).
+- **Docs 6.33.0** — `docs/6.33.0` adds the Theme Metadata API page, the `contrastReport` guarantees in the Core Package
+  page, the updated Bundle and API pages and a What's New page.
+
+### 🔧 Infrastructure
+
+- **Contrast helpers** — the repository's contrast tests call the exported `contrastReport`; new
+  `tests/contrast-report.test.ts` and `tests/definitions.test.ts` pin the report, the definitions, the bundle map and
+  the pairs.
+
+### 🔐 Security
+
+- **Dependency upgrades** — `@codemirror/lang-markdown` `^6.5.3`, `@codemirror/merge` `^6.13.0`, `@codemirror/view`
+  and its override `6.44.2`, `marked` `^18.4.0`, `@biomejs/biome` `2.6.10`, `@types/node` `26.6.11`, `@fsegurai/manifest-generator` `^1.2.1`, `portless`
+  `^0.19.0`, `terser` `^5.51.4` and `vite` `^8.4.1`. The unused `@codemirror/legacy-modes` dev dependency is removed.
+  TypeScript stays at `7.0.2`.
+
 ---
 
 ## [6.32.0] - 2026-11-19
@@ -1000,7 +1041,9 @@ Theme packages move to the next minor version (most to `6.3.0`; `catppuccin-moch
 
 ---
 
-[unreleased]: https://github.com/fsegurai/codemirror-themes/compare/v6.32.0...HEAD
+[unreleased]: https://github.com/fsegurai/codemirror-themes/compare/v6.33.0...HEAD
+
+[6.33.0]: https://github.com/fsegurai/codemirror-themes/compare/v6.32.0...v6.33.0
 
 [6.32.0]: https://github.com/fsegurai/codemirror-themes/compare/v6.31.0...v6.32.0
 

@@ -1,5 +1,6 @@
 import type { Extension } from '@codemirror/state';
 
+import type { ThemeDefinition } from '@fsegurai/codemirror-theme-core';
 import { defineTheme } from '@fsegurai/codemirror-theme-core';
 import { applyMergeRevertStyles, type IMergeRevertStyles } from './utils';
 
@@ -44,9 +45,13 @@ const addedBackground = '#e6ffed80', // Light green with transparency for insert
   addedText = '#28a745', // Bright green for added text
   removedText = '#d73a49'; // Bright red for removed text
 
-const theme = defineTheme({
+/**
+ * Theme definition: the plain data materialLight is built from, exported so apps can read the palette directly
+ */
+const materialLightDefinition: ThemeDefinition = {
   name: 'Material Light',
   dark: false,
+  pair: 'material-dark',
   ui: {
     background: base00,
     foreground: base02,
@@ -219,7 +224,9 @@ const theme = defineTheme({
     deleted: { color: base08 },
     changed: { color: base0C },
   },
-});
+};
+
+const theme = defineTheme(materialLightDefinition);
 
 /**
  * Combined Material Light theme extension
@@ -231,4 +238,4 @@ const materialLight: Extension = theme.extension;
  */
 const materialLightMergeStyles: IMergeRevertStyles = theme.mergeStyles;
 
-export { applyMergeRevertStyles, materialLight, materialLightMergeStyles };
+export { applyMergeRevertStyles, materialLight, materialLightDefinition, materialLightMergeStyles };

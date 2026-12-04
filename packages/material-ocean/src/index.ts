@@ -1,5 +1,6 @@
 import type { Extension } from '@codemirror/state';
 
+import type { ThemeDefinition } from '@fsegurai/codemirror-theme-core';
 import { defineTheme } from '@fsegurai/codemirror-theme-core';
 import { applyMergeRevertStyles, type IMergeRevertStyles } from './utils';
 
@@ -32,7 +33,10 @@ const highlightBackground = 'rgba(0, 0, 0, 0.5)', // Active line
 const addedBackground = '#13343a80',
   removedBackground = '#3b1c2480';
 
-const theme = defineTheme({
+/**
+ * Theme definition: the plain data materialOcean is built from, exported so apps can read the palette directly
+ */
+const materialOceanDefinition: ThemeDefinition = {
   name: 'Material Ocean',
   dark: true,
   ui: {
@@ -201,7 +205,9 @@ const theme = defineTheme({
     deleted: { color: base0E },
     changed: { color: base0E },
   },
-});
+};
+
+const theme = defineTheme(materialOceanDefinition);
 
 /**
  * Combined Material Ocean theme extension
@@ -213,4 +219,4 @@ const materialOcean: Extension = theme.extension;
  */
 const materialOceanMergeStyles: IMergeRevertStyles = theme.mergeStyles;
 
-export { applyMergeRevertStyles, materialOcean, materialOceanMergeStyles };
+export { applyMergeRevertStyles, materialOcean, materialOceanDefinition, materialOceanMergeStyles };

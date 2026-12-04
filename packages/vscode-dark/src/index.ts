@@ -1,5 +1,6 @@
 import type { Extension } from '@codemirror/state';
 
+import type { ThemeDefinition } from '@fsegurai/codemirror-theme-core';
 import { defineTheme } from '@fsegurai/codemirror-theme-core';
 import { applyMergeRevertStyles, type IMergeRevertStyles } from './utils';
 
@@ -43,9 +44,13 @@ const addedBackground = '#1e3f1e80', // Dark green with transparency for inserti
   addedText = '#6cc26f', // VS Code green for added text
   removedText = '#f14c4c'; // VS Code red for removed text
 
-const theme = defineTheme({
+/**
+ * Theme definition: the plain data vsCodeDark is built from, exported so apps can read the palette directly
+ */
+const vsCodeDarkDefinition: ThemeDefinition = {
   name: 'VSCode Dark',
   dark: true,
+  pair: 'vscode-light',
   ui: {
     background: base00,
     foreground: base05,
@@ -202,7 +207,9 @@ const theme = defineTheme({
     deleted: { color: base0F },
     changed: { color: base10 },
   },
-});
+};
+
+const theme = defineTheme(vsCodeDarkDefinition);
 
 /**
  * Combined VSCode Dark theme extension
@@ -214,4 +221,4 @@ const vsCodeDark: Extension = theme.extension;
  */
 const vsCodeDarkMergeStyles: IMergeRevertStyles = theme.mergeStyles;
 
-export { applyMergeRevertStyles, vsCodeDark, vsCodeDarkMergeStyles };
+export { applyMergeRevertStyles, vsCodeDark, vsCodeDarkDefinition, vsCodeDarkMergeStyles };

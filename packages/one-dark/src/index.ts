@@ -1,5 +1,6 @@
 import type { Extension } from '@codemirror/state';
 
+import type { ThemeDefinition } from '@fsegurai/codemirror-theme-core';
 import { defineTheme } from '@fsegurai/codemirror-theme-core';
 import { applyMergeRevertStyles, type IMergeRevertStyles } from './utils';
 
@@ -35,7 +36,10 @@ const darkBackground = '#21252b',
   gutterForeground = '#8b93a6', // syntax-gutter-text-color, official #4b5263
   tooltipBackground = '#353b45';
 
-const theme = defineTheme({
+/**
+ * Theme definition: the plain data oneDark is built from, exported so apps can read the palette directly
+ */
+const oneDarkDefinition: ThemeDefinition = {
   name: 'One Dark',
   dark: true,
   ui: {
@@ -195,7 +199,9 @@ const theme = defineTheme({
     deleted: { color: red },
     changed: { color: gold },
   },
-});
+};
+
+const theme = defineTheme(oneDarkDefinition);
 
 /**
  * Combined One Dark theme extension
@@ -207,4 +213,4 @@ const oneDark: Extension = theme.extension;
  */
 const oneDarkMergeStyles: IMergeRevertStyles = theme.mergeStyles;
 
-export { applyMergeRevertStyles, oneDark, oneDarkMergeStyles };
+export { applyMergeRevertStyles, oneDark, oneDarkDefinition, oneDarkMergeStyles };

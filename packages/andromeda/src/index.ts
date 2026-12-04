@@ -1,5 +1,6 @@
 import type { Extension } from '@codemirror/state';
 
+import type { ThemeDefinition } from '@fsegurai/codemirror-theme-core';
 import { defineTheme } from '@fsegurai/codemirror-theme-core';
 import { applyMergeRevertStyles, type IMergeRevertStyles } from './utils';
 
@@ -37,7 +38,10 @@ const base00 = '#1b1e26', // Background (slightly darker for better contrast)
   removedBackground = '#78112230', // Dark red with transparency for deletions
   removedText = '#ff5d7a'; // Bright red for removed text
 
-const theme = defineTheme({
+/**
+ * Theme definition: the plain data andromeda is built from, exported so apps can read the palette directly
+ */
+const andromedaDefinition: ThemeDefinition = {
   name: 'Andromeda',
   dark: true,
   ui: {
@@ -194,7 +198,9 @@ const theme = defineTheme({
     deleted: { color: invalid },
     changed: { color: base09 },
   },
-});
+};
+
+const theme = defineTheme(andromedaDefinition);
 
 /**
  * Combined Andromeda theme extension
@@ -206,4 +212,4 @@ const andromeda: Extension = theme.extension;
  */
 const andromedaMergeStyles: IMergeRevertStyles = theme.mergeStyles;
 
-export { andromeda, andromedaMergeStyles, applyMergeRevertStyles };
+export { andromeda, andromedaDefinition, andromedaMergeStyles, applyMergeRevertStyles };

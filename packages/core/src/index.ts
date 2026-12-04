@@ -1,3 +1,9 @@
+export {
+  CONTRAST_MINIMUMS,
+  type ContrastCheck,
+  type ContrastGroup,
+  contrastReport,
+} from './contrast';
 export { type CssVariableThemeOptions, cssVariableNames, cssVariableTheme } from './css-variable-theme';
 export {
   type BaseSyntaxRoles,

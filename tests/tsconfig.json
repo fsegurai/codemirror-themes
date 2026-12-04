@@ -2,7 +2,8 @@
   "extends": "../tsconfig.json",
   "compilerOptions": {
     "types": ["bun"],
-    "noEmit": true
+    "noEmit": true,
+    "rootDir": ".."
   },
   "include": ["./**/*.ts"],
   "exclude": []

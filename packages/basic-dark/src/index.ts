@@ -1,5 +1,6 @@
 import type { Extension } from '@codemirror/state';
 
+import type { ThemeDefinition } from '@fsegurai/codemirror-theme-core';
 import { defineTheme } from '@fsegurai/codemirror-theme-core';
 import { applyMergeRevertStyles, type IMergeRevertStyles } from './utils';
 
@@ -38,9 +39,13 @@ const base00 = '#1e2124', // Background (slightly darker for better contrast)
   addedText = '#73c991', // Green for added text
   removedText = '#f07178'; // Red for removed text
 
-const theme = defineTheme({
+/**
+ * Theme definition: the plain data basicDark is built from, exported so apps can read the palette directly
+ */
+const basicDarkDefinition: ThemeDefinition = {
   name: 'Basic Dark',
   dark: true,
+  pair: 'basic-light',
   ui: {
     background: base00,
     foreground: base01,
@@ -194,7 +199,9 @@ const theme = defineTheme({
     deleted: { color: base08 },
     changed: { color: base09 },
   },
-});
+};
+
+const theme = defineTheme(basicDarkDefinition);
 
 /**
  * Combined Basic Dark theme extension
@@ -206,4 +213,4 @@ const basicDark: Extension = theme.extension;
  */
 const basicDarkMergeStyles: IMergeRevertStyles = theme.mergeStyles;
 
-export { applyMergeRevertStyles, basicDark, basicDarkMergeStyles };
+export { applyMergeRevertStyles, basicDark, basicDarkDefinition, basicDarkMergeStyles };

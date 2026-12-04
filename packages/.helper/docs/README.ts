@@ -35,6 +35,7 @@ const readmeTemplate = `<p align="center">
 - [Installation](#installation)
 \t- [{{NPM_PACKAGE}}](#{{NPM_PACKAGE}})
 \t- [Using Theme](#using-theme)
+\t- [Reading the Palette](#reading-the-palette)
 - [More Resources](#more-resources)
 \t- [Available Themes](#available-themes)
 \t- [Demo Application](#demo-application)
@@ -71,6 +72,24 @@ let editor = new EditorView({
 \`\`\`
 
 Read the [CodeMirror documentation](https://codemirror.net/6/examples/styling/) for more details about themes.
+
+## Reading the Palette
+
+The package also exports the plain-data definition the theme is built from, so an app can read its colors without
+evaluating the built files. An app that imports only the theme above does not bundle the export (it is tree-shaken).
+
+\`\`\`javascript
+import { {{IMPORT_NAME}}Definition } from '{{IMPORT_PATH}}'
+
+{{IMPORT_NAME}}Definition.dark // boolean
+{{IMPORT_NAME}}Definition.ui.background // '#rrggbb'
+{{IMPORT_NAME}}Definition.syntax.comment // { color: '#rrggbb', ... }
+{{IMPORT_NAME}}Definition.pair // package folder of the light/dark counterpart, when the theme has one
+\`\`\`
+
+The bundle package also exports \`themeDefinitions\` (every definition by package folder name) and \`themePairs\` (the
+natural \`[light, dark]\` pairs). To check the contrast of a definition, see \`contrastReport\` in
+[@fsegurai/codemirror-theme-core](https://www.npmjs.com/package/@fsegurai/codemirror-theme-core).
 
 ### Available Themes
 

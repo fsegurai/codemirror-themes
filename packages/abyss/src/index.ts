@@ -1,5 +1,6 @@
 import type { Extension } from '@codemirror/state';
 
+import type { ThemeDefinition } from '@fsegurai/codemirror-theme-core';
 import { defineTheme } from '@fsegurai/codemirror-theme-core';
 import { applyMergeRevertStyles, type IMergeRevertStyles } from './utils';
 
@@ -33,7 +34,10 @@ const base00 = '#000c18', // - Background (deep ocean blue)
   removedBackground = '#78112240', // Dark red with transparency for deletions
   removedText = '#ff6b7d'; // Bright red for removed text
 
-const theme = defineTheme({
+/**
+ * Theme definition: the plain data abyss is built from, exported so apps can read the palette directly
+ */
+const abyssDefinition: ThemeDefinition = {
   name: 'Abyss',
   dark: true,
   ui: {
@@ -201,7 +205,9 @@ const theme = defineTheme({
     deleted: { color: base08 },
     changed: { color: base0C },
   },
-});
+};
+
+const theme = defineTheme(abyssDefinition);
 
 /**
  * Combined Abyss theme extension
@@ -213,4 +219,4 @@ const abyss: Extension = theme.extension;
  */
 const abyssMergeStyles: IMergeRevertStyles = theme.mergeStyles;
 
-export { abyss, abyssMergeStyles, applyMergeRevertStyles };
+export { abyss, abyssDefinition, abyssMergeStyles, applyMergeRevertStyles };
