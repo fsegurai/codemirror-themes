@@ -1,5 +1,6 @@
 import type { Extension } from '@codemirror/state';
 
+import type { ThemeDefinition } from '@fsegurai/codemirror-theme-core';
 import { defineTheme } from '@fsegurai/codemirror-theme-core';
 import { applyMergeRevertStyles, type IMergeRevertStyles } from './utils';
 
@@ -44,9 +45,13 @@ const addedBackground = '#e6ffec80', // GitHub light green with transparency
   removedBackground = '#ffebe980', // GitHub light red with transparency
   addedText = '#0f6d31'; // GitHub dark green for added text
 
-const theme = defineTheme({
+/**
+ * Theme definition: the plain data githubLight is built from, exported so apps can read the palette directly
+ */
+const githubLightDefinition: ThemeDefinition = {
   name: 'GitHub Light',
   dark: false,
+  pair: 'github-dark',
   ui: {
     background: base00,
     foreground: base01,
@@ -205,7 +210,9 @@ const theme = defineTheme({
     deleted: { color: invalid },
     changed: { color: base0C },
   },
-});
+};
+
+const theme = defineTheme(githubLightDefinition);
 
 /**
  * Combined GitHub Light theme extension
@@ -217,4 +224,4 @@ const githubLight: Extension = theme.extension;
  */
 const githubLightMergeStyles: IMergeRevertStyles = theme.mergeStyles;
 
-export { applyMergeRevertStyles, githubLight, githubLightMergeStyles };
+export { applyMergeRevertStyles, githubLight, githubLightDefinition, githubLightMergeStyles };

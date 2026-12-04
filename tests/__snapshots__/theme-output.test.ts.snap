@@ -663,6 +663,7 @@ exports[`abcdef editor UI rules 1`] = `
 exports[`abcdef export surface 1`] = `
 [
   "abcdef: object",
+  "abcdefDefinition: object",
   "abcdefMergeStyles: object",
   "applyMergeRevertStyles: function",
 ]
@@ -1331,6 +1332,7 @@ exports[`abyss editor UI rules 1`] = `
 exports[`abyss export surface 1`] = `
 [
   "abyss: object",
+  "abyssDefinition: object",
   "abyssMergeStyles: object",
   "applyMergeRevertStyles: function",
 ]
@@ -1999,6 +2001,7 @@ exports[`android-studio editor UI rules 1`] = `
 exports[`android-studio export surface 1`] = `
 [
   "androidStudio: object",
+  "androidStudioDefinition: object",
   "androidStudioMergeStyles: object",
   "applyMergeRevertStyles: function",
 ]
@@ -2667,6 +2670,7 @@ exports[`andromeda editor UI rules 1`] = `
 exports[`andromeda export surface 1`] = `
 [
   "andromeda: object",
+  "andromedaDefinition: object",
   "andromedaMergeStyles: object",
   "applyMergeRevertStyles: function",
 ]
@@ -3336,6 +3340,7 @@ exports[`basic-dark export surface 1`] = `
 [
   "applyMergeRevertStyles: function",
   "basicDark: object",
+  "basicDarkDefinition: object",
   "basicDarkMergeStyles: object",
 ]
 `;
@@ -4004,6 +4009,7 @@ exports[`basic-light export surface 1`] = `
 [
   "applyMergeRevertStyles: function",
   "basicLight: object",
+  "basicLightDefinition: object",
   "basicLightMergeStyles: object",
 ]
 `;
@@ -4672,6 +4678,7 @@ exports[`catppuccin-mocha export surface 1`] = `
 [
   "applyMergeRevertStyles: function",
   "catppuccinMocha: object",
+  "catppuccinMochaDefinition: object",
   "catppuccinMochaMergeStyles: object",
 ]
 `;
@@ -5340,6 +5347,7 @@ exports[`cobalt2 export surface 1`] = `
 [
   "applyMergeRevertStyles: function",
   "cobalt2: object",
+  "cobalt2Definition: object",
   "cobalt2MergeStyles: object",
 ]
 `;
@@ -6008,6 +6016,7 @@ exports[`forest export surface 1`] = `
 [
   "applyMergeRevertStyles: function",
   "forest: object",
+  "forestDefinition: object",
   "forestMergeStyles: object",
 ]
 `;
@@ -6676,6 +6685,7 @@ exports[`github-dark export surface 1`] = `
 [
   "applyMergeRevertStyles: function",
   "githubDark: object",
+  "githubDarkDefinition: object",
   "githubDarkMergeStyles: object",
 ]
 `;
@@ -7344,6 +7354,7 @@ exports[`github-light export surface 1`] = `
 [
   "applyMergeRevertStyles: function",
   "githubLight: object",
+  "githubLightDefinition: object",
   "githubLightMergeStyles: object",
 ]
 `;
@@ -8012,6 +8023,7 @@ exports[`gruvbox-dark export surface 1`] = `
 [
   "applyMergeRevertStyles: function",
   "gruvboxDark: object",
+  "gruvboxDarkDefinition: object",
   "gruvboxDarkMergeStyles: object",
 ]
 `;
@@ -8680,6 +8692,7 @@ exports[`gruvbox-light export surface 1`] = `
 [
   "applyMergeRevertStyles: function",
   "gruvboxLight: object",
+  "gruvboxLightDefinition: object",
   "gruvboxLightMergeStyles: object",
 ]
 `;
@@ -9348,6 +9361,7 @@ exports[`high-contrast-dark export surface 1`] = `
 [
   "applyMergeRevertStyles: function",
   "highContrastDark: object",
+  "highContrastDarkDefinition: object",
   "highContrastDarkMergeStyles: object",
 ]
 `;
@@ -10016,6 +10030,7 @@ exports[`high-contrast-light export surface 1`] = `
 [
   "applyMergeRevertStyles: function",
   "highContrastLight: object",
+  "highContrastLightDefinition: object",
   "highContrastLightMergeStyles: object",
 ]
 `;
@@ -10684,6 +10699,7 @@ exports[`material-dark export surface 1`] = `
 [
   "applyMergeRevertStyles: function",
   "materialDark: object",
+  "materialDarkDefinition: object",
   "materialDarkMergeStyles: object",
 ]
 `;
@@ -11352,6 +11368,7 @@ exports[`material-light export surface 1`] = `
 [
   "applyMergeRevertStyles: function",
   "materialLight: object",
+  "materialLightDefinition: object",
   "materialLightMergeStyles: object",
 ]
 `;
@@ -12020,6 +12037,7 @@ exports[`material-ocean export surface 1`] = `
 [
   "applyMergeRevertStyles: function",
   "materialOcean: object",
+  "materialOceanDefinition: object",
   "materialOceanMergeStyles: object",
 ]
 `;
@@ -12688,6 +12706,7 @@ exports[`monokai export surface 1`] = `
 [
   "applyMergeRevertStyles: function",
   "monokai: object",
+  "monokaiDefinition: object",
   "monokaiMergeStyles: object",
 ]
 `;
@@ -13356,6 +13375,7 @@ exports[`nord export surface 1`] = `
 [
   "applyMergeRevertStyles: function",
   "nord: object",
+  "nordDefinition: object",
   "nordMergeStyles: object",
 ]
 `;
@@ -14024,6 +14044,7 @@ exports[`palenight export surface 1`] = `
 [
   "applyMergeRevertStyles: function",
   "palenight: object",
+  "palenightDefinition: object",
   "palenightMergeStyles: object",
 ]
 `;
@@ -14692,6 +14713,7 @@ exports[`solarized-dark export surface 1`] = `
 [
   "applyMergeRevertStyles: function",
   "solarizedDark: object",
+  "solarizedDarkDefinition: object",
   "solarizedDarkMergeStyles: object",
 ]
 `;
@@ -15360,6 +15382,7 @@ exports[`solarized-light export surface 1`] = `
 [
   "applyMergeRevertStyles: function",
   "solarizedLight: object",
+  "solarizedLightDefinition: object",
   "solarizedLightMergeStyles: object",
 ]
 `;
@@ -16028,6 +16051,7 @@ exports[`synthwave-84 export surface 1`] = `
 [
   "applyMergeRevertStyles: function",
   "synthwave84: object",
+  "synthwave84Definition: object",
   "synthwave84MergeStyles: object",
 ]
 `;
@@ -16696,6 +16720,7 @@ exports[`tokyo-night-day export surface 1`] = `
 [
   "applyMergeRevertStyles: function",
   "tokyoNightDay: object",
+  "tokyoNightDayDefinition: object",
   "tokyoNightDayMergeStyles: object",
 ]
 `;
@@ -17364,6 +17389,7 @@ exports[`tokyo-night-storm export surface 1`] = `
 [
   "applyMergeRevertStyles: function",
   "tokyoNightStorm: object",
+  "tokyoNightStormDefinition: object",
   "tokyoNightStormMergeStyles: object",
 ]
 `;
@@ -18032,6 +18058,7 @@ exports[`volcano export surface 1`] = `
 [
   "applyMergeRevertStyles: function",
   "volcano: object",
+  "volcanoDefinition: object",
   "volcanoMergeStyles: object",
 ]
 `;
@@ -18700,6 +18727,7 @@ exports[`vscode-dark export surface 1`] = `
 [
   "applyMergeRevertStyles: function",
   "vsCodeDark: object",
+  "vsCodeDarkDefinition: object",
   "vsCodeDarkMergeStyles: object",
 ]
 `;
@@ -19368,6 +19396,7 @@ exports[`vscode-light export surface 1`] = `
 [
   "applyMergeRevertStyles: function",
   "vsCodeLight: object",
+  "vsCodeLightDefinition: object",
   "vsCodeLightMergeStyles: object",
 ]
 `;
@@ -20036,6 +20065,7 @@ exports[`catppuccin-latte export surface 1`] = `
 [
   "applyMergeRevertStyles: function",
   "catppuccinLatte: object",
+  "catppuccinLatteDefinition: object",
   "catppuccinLatteMergeStyles: object",
 ]
 `;
@@ -20704,6 +20734,7 @@ exports[`dracula export surface 1`] = `
 [
   "applyMergeRevertStyles: function",
   "dracula: object",
+  "draculaDefinition: object",
   "draculaMergeStyles: object",
 ]
 `;
@@ -21372,6 +21403,7 @@ exports[`one-dark export surface 1`] = `
 [
   "applyMergeRevertStyles: function",
   "oneDark: object",
+  "oneDarkDefinition: object",
   "oneDarkMergeStyles: object",
 ]
 `;
@@ -22040,6 +22072,7 @@ exports[`rose-pine-dawn export surface 1`] = `
 [
   "applyMergeRevertStyles: function",
   "rosePineDawn: object",
+  "rosePineDawnDefinition: object",
   "rosePineDawnMergeStyles: object",
 ]
 `;

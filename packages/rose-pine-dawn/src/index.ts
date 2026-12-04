@@ -1,5 +1,6 @@
 import type { Extension } from '@codemirror/state';
 
+import type { ThemeDefinition } from '@fsegurai/codemirror-theme-core';
 import { defineTheme } from '@fsegurai/codemirror-theme-core';
 import { applyMergeRevertStyles, type IMergeRevertStyles } from './utils';
 
@@ -28,7 +29,10 @@ const base = '#faf4ed',
   highlightMed = '#dfdad9',
   highlightHigh = '#cecacd';
 
-const theme = defineTheme({
+/**
+ * Theme definition: the plain data rosePineDawn is built from, exported so apps can read the palette directly
+ */
+const rosePineDawnDefinition: ThemeDefinition = {
   name: 'Rosé Pine Dawn',
   dark: false,
   ui: {
@@ -188,7 +192,9 @@ const theme = defineTheme({
     deleted: { color: love },
     changed: { color: gold },
   },
-});
+};
+
+const theme = defineTheme(rosePineDawnDefinition);
 
 /**
  * Combined Rosé Pine Dawn theme extension
@@ -200,4 +206,4 @@ const rosePineDawn: Extension = theme.extension;
  */
 const rosePineDawnMergeStyles: IMergeRevertStyles = theme.mergeStyles;
 
-export { applyMergeRevertStyles, rosePineDawn, rosePineDawnMergeStyles };
+export { applyMergeRevertStyles, rosePineDawn, rosePineDawnDefinition, rosePineDawnMergeStyles };

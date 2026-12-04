@@ -1,5 +1,6 @@
 import type { Extension } from '@codemirror/state';
 
+import type { ThemeDefinition } from '@fsegurai/codemirror-theme-core';
 import { defineTheme } from '@fsegurai/codemirror-theme-core';
 import { applyMergeRevertStyles, type IMergeRevertStyles } from './utils';
 
@@ -40,9 +41,13 @@ const darkBackground = '#181825',
 const addedBackground = '#a6e3a140',
   removedBackground = '#f38ba840';
 
-const theme = defineTheme({
+/**
+ * Theme definition: the plain data catppuccinMocha is built from, exported so apps can read the palette directly
+ */
+const catppuccinMochaDefinition: ThemeDefinition = {
   name: 'Catppuccin Mocha',
   dark: true,
+  pair: 'catppuccin-latte',
   ui: {
     background: base00,
     foreground: base04,
@@ -205,7 +210,9 @@ const theme = defineTheme({
     deleted: { color: red },
     changed: { color: yellow },
   },
-});
+};
+
+const theme = defineTheme(catppuccinMochaDefinition);
 
 /**
  * Combined Catppuccin Mocha theme extension
@@ -217,4 +224,4 @@ const catppuccinMocha: Extension = theme.extension;
  */
 const catppuccinMochaMergeStyles: IMergeRevertStyles = theme.mergeStyles;
 
-export { applyMergeRevertStyles, catppuccinMocha, catppuccinMochaMergeStyles };
+export { applyMergeRevertStyles, catppuccinMocha, catppuccinMochaDefinition, catppuccinMochaMergeStyles };

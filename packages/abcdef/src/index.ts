@@ -1,5 +1,6 @@
 import type { Extension } from '@codemirror/state';
 
+import type { ThemeDefinition } from '@fsegurai/codemirror-theme-core';
 import { defineTheme } from '@fsegurai/codemirror-theme-core';
 import { applyMergeRevertStyles, type IMergeRevertStyles } from './utils';
 
@@ -31,7 +32,10 @@ const base00 = '#0a0e14', // Background (slightly deeper for better contrast)
   addedText = '#7aecb3', // Bright mint green for added text
   removedText = '#ff8a80'; // Soft red for removed text
 
-const theme = defineTheme({
+/**
+ * Theme definition: the plain data abcdef is built from, exported so apps can read the palette directly
+ */
+const abcdefDefinition: ThemeDefinition = {
   name: 'Abcdef',
   dark: true,
   ui: {
@@ -186,7 +190,9 @@ const theme = defineTheme({
     deleted: { color: invalid },
     changed: { color: '#ff9cac' },
   },
-});
+};
+
+const theme = defineTheme(abcdefDefinition);
 
 /**
  * Combined Abcdef theme extension
@@ -198,4 +204,4 @@ const abcdef: Extension = theme.extension;
  */
 const abcdefMergeStyles: IMergeRevertStyles = theme.mergeStyles;
 
-export { abcdef, abcdefMergeStyles, applyMergeRevertStyles };
+export { abcdef, abcdefDefinition, abcdefMergeStyles, applyMergeRevertStyles };

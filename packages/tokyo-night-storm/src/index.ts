@@ -1,5 +1,6 @@
 import type { Extension } from '@codemirror/state';
 
+import type { ThemeDefinition } from '@fsegurai/codemirror-theme-core';
 import { defineTheme } from '@fsegurai/codemirror-theme-core';
 import { applyMergeRevertStyles, type IMergeRevertStyles } from './utils';
 
@@ -36,9 +37,13 @@ const highlightBackground = '#292e427a', // Line highlight with transparency
 const addedBackground = '#3b4a3880', // Dark green with transparency for insertions
   removedBackground = '#4a393a80'; // Dark red with transparency for deletions
 
-const theme = defineTheme({
+/**
+ * Theme definition: the plain data tokyoNightStorm is built from, exported so apps can read the palette directly
+ */
+const tokyoNightStormDefinition: ThemeDefinition = {
   name: 'Tokyo Night Storm',
   dark: true,
+  pair: 'tokyo-night-day',
   ui: {
     background: base00,
     foreground: base04,
@@ -197,7 +202,9 @@ const theme = defineTheme({
     deleted: { color: base07 },
     changed: { color: base08 },
   },
-});
+};
+
+const theme = defineTheme(tokyoNightStormDefinition);
 
 /**
  * Combined Tokyo Night Storm theme extension
@@ -209,4 +216,4 @@ const tokyoNightStorm: Extension = theme.extension;
  */
 const tokyoNightStormMergeStyles: IMergeRevertStyles = theme.mergeStyles;
 
-export { applyMergeRevertStyles, tokyoNightStorm, tokyoNightStormMergeStyles };
+export { applyMergeRevertStyles, tokyoNightStorm, tokyoNightStormDefinition, tokyoNightStormMergeStyles };

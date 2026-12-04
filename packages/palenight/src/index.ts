@@ -1,5 +1,6 @@
 import type { Extension } from '@codemirror/state';
 
+import type { ThemeDefinition } from '@fsegurai/codemirror-theme-core';
 import { defineTheme } from '@fsegurai/codemirror-theme-core';
 import { applyMergeRevertStyles, type IMergeRevertStyles } from './utils';
 
@@ -37,7 +38,10 @@ const darkBackground = '#202331', // Darker background for panels and gutter
 const addedBackground = '#2c3c2e80', // Dark green with transparency for insertions
   removedBackground = '#3e2e3180'; // Dark red with transparency for deletions
 
-const theme = defineTheme({
+/**
+ * Theme definition: the plain data palenight is built from, exported so apps can read the palette directly
+ */
+const palenightDefinition: ThemeDefinition = {
   name: 'Palenight',
   dark: true,
   ui: {
@@ -204,7 +208,9 @@ const theme = defineTheme({
     deleted: { color: base0B },
     changed: { color: base08 },
   },
-});
+};
+
+const theme = defineTheme(palenightDefinition);
 
 /**
  * Combined Palenight theme extension
@@ -216,4 +222,4 @@ const palenight: Extension = theme.extension;
  */
 const palenightMergeStyles: IMergeRevertStyles = theme.mergeStyles;
 
-export { applyMergeRevertStyles, palenight, palenightMergeStyles };
+export { applyMergeRevertStyles, palenight, palenightDefinition, palenightMergeStyles };

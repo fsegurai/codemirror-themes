@@ -1,5 +1,6 @@
 import type { Extension } from '@codemirror/state';
 
+import type { ThemeDefinition } from '@fsegurai/codemirror-theme-core';
 import { defineTheme } from '@fsegurai/codemirror-theme-core';
 import { applyMergeRevertStyles, type IMergeRevertStyles } from './utils';
 
@@ -40,7 +41,10 @@ const base00 = '#282b2e', // Background (authentic IntelliJ IDEA dark theme)
   addedBackground = '#294436', // Dark green for insertions, matching IntelliJ
   removedBackground = '#484a4a'; // Dark gray/red for deletions
 
-const theme = defineTheme({
+/**
+ * Theme definition: the plain data androidStudio is built from, exported so apps can read the palette directly
+ */
+const androidStudioDefinition: ThemeDefinition = {
   name: 'Android Studio',
   dark: true,
   ui: {
@@ -197,7 +201,9 @@ const theme = defineTheme({
     deleted: { color: invalid },
     changed: { color: base06 },
   },
-});
+};
+
+const theme = defineTheme(androidStudioDefinition);
 
 /**
  * Combined Android Studio theme extension
@@ -209,4 +215,4 @@ const androidStudio: Extension = theme.extension;
  */
 const androidStudioMergeStyles: IMergeRevertStyles = theme.mergeStyles;
 
-export { androidStudio, androidStudioMergeStyles, applyMergeRevertStyles };
+export { androidStudio, androidStudioDefinition, androidStudioMergeStyles, applyMergeRevertStyles };

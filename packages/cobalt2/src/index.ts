@@ -1,5 +1,6 @@
 import type { Extension } from '@codemirror/state';
 
+import type { ThemeDefinition } from '@fsegurai/codemirror-theme-core';
 import { defineTheme } from '@fsegurai/codemirror-theme-core';
 import { applyMergeRevertStyles, type IMergeRevertStyles } from './utils';
 
@@ -48,7 +49,10 @@ const background = '#193549', // Main editor background
 const addedBackground = '#3ad90033', // Light green with transparency for insertions
   removedBackground = '#ee3a4333'; // Light red with transparency for deletions
 
-const theme = defineTheme({
+/**
+ * Theme definition: the plain data cobalt2 is built from, exported so apps can read the palette directly
+ */
+const cobalt2Definition: ThemeDefinition = {
   name: 'Cobalt2',
   dark: true,
   ui: {
@@ -213,7 +217,9 @@ const theme = defineTheme({
     deleted: { color: pink },
     changed: { color: cursor },
   },
-});
+};
+
+const theme = defineTheme(cobalt2Definition);
 
 /**
  * Combined Cobalt2 theme extension
@@ -225,4 +231,4 @@ const cobalt2: Extension = theme.extension;
  */
 const cobalt2MergeStyles: IMergeRevertStyles = theme.mergeStyles;
 
-export { applyMergeRevertStyles, cobalt2, cobalt2MergeStyles };
+export { applyMergeRevertStyles, cobalt2, cobalt2Definition, cobalt2MergeStyles };

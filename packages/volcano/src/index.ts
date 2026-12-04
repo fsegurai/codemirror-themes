@@ -1,5 +1,6 @@
 import type { Extension } from '@codemirror/state';
 
+import type { ThemeDefinition } from '@fsegurai/codemirror-theme-core';
 import { defineTheme } from '@fsegurai/codemirror-theme-core';
 import { applyMergeRevertStyles, type IMergeRevertStyles } from './utils';
 
@@ -40,7 +41,10 @@ const invalid = '#ffffff',
 const addedBackground = '#2a4a0080', // Dark green with transparency for insertions
   removedBackground = '#750000a0'; // Dark red with transparency for deletions
 
-const theme = defineTheme({
+/**
+ * Theme definition: the plain data volcano is built from, exported so apps can read the palette directly
+ */
+const volcanoDefinition: ThemeDefinition = {
   name: 'Volcano',
   dark: true,
   ui: {
@@ -215,7 +219,9 @@ const theme = defineTheme({
     deleted: { color: base08 },
     changed: { color: base09 },
   },
-});
+};
+
+const theme = defineTheme(volcanoDefinition);
 
 /**
  * Combined Volcano theme extension
@@ -227,4 +233,4 @@ const volcano: Extension = theme.extension;
  */
 const volcanoMergeStyles: IMergeRevertStyles = theme.mergeStyles;
 
-export { applyMergeRevertStyles, volcano, volcanoMergeStyles };
+export { applyMergeRevertStyles, volcano, volcanoDefinition, volcanoMergeStyles };

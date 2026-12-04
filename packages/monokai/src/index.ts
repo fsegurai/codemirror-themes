@@ -1,5 +1,6 @@
 import type { Extension } from '@codemirror/state';
 
+import type { ThemeDefinition } from '@fsegurai/codemirror-theme-core';
 import { defineTheme } from '@fsegurai/codemirror-theme-core';
 import { applyMergeRevertStyles, type IMergeRevertStyles } from './utils';
 
@@ -35,7 +36,10 @@ const invalid = '#fd867e', // Error color - Red
 const addedBackground = '#3d4d3880', // Dark green with transparency for insertions
   removedBackground = '#4d393980'; // Dark red with transparency for deletions
 
-const theme = defineTheme({
+/**
+ * Theme definition: the plain data monokai is built from, exported so apps can read the palette directly
+ */
+const monokaiDefinition: ThemeDefinition = {
   name: 'Monokai',
   dark: true,
   ui: {
@@ -201,7 +205,9 @@ const theme = defineTheme({
     deleted: { color: invalid },
     changed: { color: base08 },
   },
-});
+};
+
+const theme = defineTheme(monokaiDefinition);
 
 /**
  * Combined Monokai theme extension
@@ -213,4 +219,4 @@ const monokai: Extension = theme.extension;
  */
 const monokaiMergeStyles: IMergeRevertStyles = theme.mergeStyles;
 
-export { applyMergeRevertStyles, monokai, monokaiMergeStyles };
+export { applyMergeRevertStyles, monokai, monokaiDefinition, monokaiMergeStyles };

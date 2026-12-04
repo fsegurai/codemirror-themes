@@ -473,6 +473,11 @@ export interface ThemeDefinition {
   /** Human-readable theme name. */
   name: string;
   dark: boolean;
+  /**
+   * Package folder name of the natural light/dark counterpart (`github-light` names `github-dark` and the other way
+   * round). Unset when the theme has no natural counterpart. Metadata only: it does not affect the built theme.
+   */
+  pair?: string;
   ui: UiPalette;
   syntax: SyntaxRoles;
 }

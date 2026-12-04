@@ -1,5 +1,6 @@
 import type { Extension } from '@codemirror/state';
 
+import type { ThemeDefinition } from '@fsegurai/codemirror-theme-core';
 import { defineTheme } from '@fsegurai/codemirror-theme-core';
 import { applyMergeRevertStyles, type IMergeRevertStyles } from './utils';
 
@@ -39,9 +40,13 @@ const highlightBackground = '#ffc42e25', // Line highlight with transparency
 const addedBackground = '#d8e5bc80', // Light base0B with transparency for insertions
   removedBackground = '#f7cfcf80'; // Light base0A with transparency for deletions
 
-const theme = defineTheme({
+/**
+ * Theme definition: the plain data gruvboxLight is built from, exported so apps can read the palette directly
+ */
+const gruvboxLightDefinition: ThemeDefinition = {
   name: 'Gruvbox Light',
   dark: false,
+  pair: 'gruvbox-dark',
   ui: {
     background: base05,
     foreground: base00,
@@ -198,7 +203,9 @@ const theme = defineTheme({
     deleted: { color: base0A },
     changed: { color: base0E },
   },
-});
+};
+
+const theme = defineTheme(gruvboxLightDefinition);
 
 /**
  * Combined Gruvbox Light theme extension
@@ -210,4 +217,4 @@ const gruvboxLight: Extension = theme.extension;
  */
 const gruvboxLightMergeStyles: IMergeRevertStyles = theme.mergeStyles;
 
-export { applyMergeRevertStyles, gruvboxLight, gruvboxLightMergeStyles };
+export { applyMergeRevertStyles, gruvboxLight, gruvboxLightDefinition, gruvboxLightMergeStyles };

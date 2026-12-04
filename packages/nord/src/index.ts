@@ -1,5 +1,6 @@
 import type { Extension } from '@codemirror/state';
 
+import type { ThemeDefinition } from '@fsegurai/codemirror-theme-core';
 import { defineTheme } from '@fsegurai/codemirror-theme-core';
 import { applyMergeRevertStyles, type IMergeRevertStyles } from './utils';
 
@@ -40,7 +41,10 @@ const invalid = '#d30102', // Bright red for errors
 const addedBackground = '#3b4a3880', // Dark green with transparency for insertions
   removedBackground = '#4a393a80'; // Dark red with transparency for deletions
 
-const theme = defineTheme({
+/**
+ * Theme definition: the plain data nord is built from, exported so apps can read the palette directly
+ */
+const nordDefinition: ThemeDefinition = {
   name: 'Nord',
   dark: true,
   ui: {
@@ -208,7 +212,9 @@ const theme = defineTheme({
     deleted: { color: base0A },
     changed: { color: base0E },
   },
-});
+};
+
+const theme = defineTheme(nordDefinition);
 
 /**
  * Combined Nord theme extension
@@ -220,4 +226,4 @@ const nord: Extension = theme.extension;
  */
 const nordMergeStyles: IMergeRevertStyles = theme.mergeStyles;
 
-export { applyMergeRevertStyles, nord, nordMergeStyles };
+export { applyMergeRevertStyles, nord, nordDefinition, nordMergeStyles };
