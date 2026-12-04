@@ -39,6 +39,7 @@ engaging and adaptable to different coding styles and user preferences.
 	- [@fsegurai/codemirror-theme-bundle](#@fseguraicodemirror-theme-bundle)
 	- [Using a Specific Theme](#using-a-specific-theme)
 - [Custom and CSS-Variable Themes](#custom-and-css-variable-themes)
+- [Theme Metadata](#theme-metadata)
 - [More Resources](#more-resources)
 	- [Available Themes](#available-themes)
 	- [Demo Application](#demo-application)
@@ -78,7 +79,7 @@ Every theme package depends on `@fsegurai/codemirror-theme-core` (installed auto
 maps, CDN), map the core too: the theme builds import it.
 
 Read the [CodeMirror documentation](https://codemirror.net/6/examples/styling/) for more details about themes. The
-versioned documentation of this release is in [`docs/6.32.0`](./docs/6.32.0/content/README.md).
+versioned documentation of this release is in [`docs/6.33.0`](./docs/6.33.0/content/README.md).
 
 ## Custom and CSS-Variable Themes
 
@@ -105,6 +106,28 @@ const extensions = [basicSetup, cssVariableTheme({ dark: false }).extension];
 The [core README](./packages/core/README.md) lists every variable it reads (14 base colors, then per-part and
 per-syntax-role overrides), its options, and an Angular example. Both functions are also exported by
 `@fsegurai/codemirror-theme-bundle`.
+
+## Theme Metadata
+
+Read a theme's colors, its contrast and its light/dark counterpart as data, without evaluating built files:
+
+| Need | Export | From |
+|------|--------|------|
+| The palette of one theme | `<name>Definition` (e.g. `githubDarkDefinition`) | each theme package and the bundle |
+| Every palette | `themeDefinitions` (keyed by package folder, e.g. `'github-dark'`) | bundle |
+| Natural light/dark pairs | `themePairs` (`[light, dark]` tuples) and `definition.pair` | bundle, each definition |
+| Contrast of a palette | `contrastReport(definition)` | core and bundle |
+
+```typescript
+import { contrastReport, themeDefinitions, themePairs } from '@fsegurai/codemirror-theme-bundle';
+
+themeDefinitions['github-dark'].ui.background; // '#0d1117'
+themePairs.find(([light]) => light === 'github-light'); // ['github-light', 'github-dark']
+contrastReport(themeDefinitions['github-dark']).filter((check) => check.ratio < check.min); // []
+```
+
+Importing only a theme extension does not bundle these exports (they are tree-shaken). The contrast guarantees are
+documented in the [core README](./packages/core/README.md#contrastreport).
 
 ### Available Themes
 
