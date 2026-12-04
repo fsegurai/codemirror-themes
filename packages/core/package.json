@@ -1,6 +1,6 @@
 {
   "name": "@fsegurai/codemirror-theme-core",
-  "version": "6.0.0",
+  "version": "6.1.0",
   "description": "Shared theme builder (defineTheme) and CSS-variable theme for the @fsegurai CodeMirror themes",
   "type": "module",
   "main": "dist/index.cjs",
