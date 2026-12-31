@@ -1,7 +1,7 @@
 /** Regression tests for reported issues. */
 import { describe, expect, test } from 'bun:test';
 import { contrastRatio, parseColor } from './support/contrast';
-import { loadTheme, resolvedHighlights } from './support/themes';
+import { editorCss, loadTheme, resolvedHighlights, ruleFor } from './support/themes';
 import { TEXT_MIN, themeSurfaces } from './support/wcag';
 
 const { extension } = await loadTheme('github-light');
@@ -25,4 +25,10 @@ describe('#140 github-light token contrast', () => {
       });
     }
   }
+});
+
+test.each(['.cm-matchingBracket', '.cm-nonmatchingBracket'])('#147 only a focused editor highlights %s', (selector) => {
+  const css = editorCss(extension);
+  expect(ruleFor(css, `&.cm-focused ${selector}`)).toBeDefined();
+  expect(ruleFor(css, selector)).toBeUndefined();
 });

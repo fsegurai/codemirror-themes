@@ -740,13 +740,13 @@ export function uiTemplate(ui: UiPalette): Record<string, UiDeclarations> {
     '.cm-lintPoint-error': { borderBottom: `${ui.diagnostic.underlineWidth} wavy ${ui.diagnostic.error}` },
     '.cm-lintPoint-warning': { borderBottom: `${ui.diagnostic.underlineWidth} wavy ${ui.diagnostic.warning}` },
     '.cm-lintPoint-info': { borderBottom: `${ui.diagnostic.underlineWidth} wavy ${ui.diagnostic.info}` },
-    '.cm-matchingBracket': {
+    '&.cm-focused .cm-matchingBracket': {
       backgroundColor: ui.matchingBracket.background,
       outline: `${ui.outlineWidth} solid ${ui.matchingBracket.outline}`,
       borderRadius: generalMatching.borderRadius,
       boxShadow: ui.matchingBracket.shadow,
     },
-    '.cm-nonmatchingBracket': {
+    '&.cm-focused .cm-nonmatchingBracket': {
       backgroundColor: ui.nonMatchingBracket.background,
       outline: `${ui.outlineWidth} solid ${ui.nonMatchingBracket.outline}`,
       borderRadius: generalMatching.borderRadius,

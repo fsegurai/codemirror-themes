@@ -606,13 +606,11 @@ exports[`abcdef editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%234fc1ff%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%234fc1ff%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23efbb24%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #3a4a5f60; border-radius: 2px; box-shadow: none; outline: 1px solid #abcdef }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #391d1d08 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #ff8a80 }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #1d391d4d }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #7aecb3 }
 .ͼ0 .cm-mergeSpacer { background: #242936 }
-.ͼ0 .cm-nonmatchingBracket { background-color: #3a4a5f40; border-radius: 2px; outline: 1px solid #abcdef }
 .ͼ0 .cm-panel button { background-color: #3a4a5f; background-image: none; border: none; border-radius: 4px; color: #e0edff; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #4a5a6f; border: none; box-shadow: none; color: #e0edff }
 .ͼ0 .cm-panel.cm-gotoLine { color: #d8e1f0; padding: 2px 10px }
@@ -657,6 +655,8 @@ exports[`abcdef editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #1d391d4d !important; border: 1px solid #7aecb340; border-radius: 3px; color: #7aecb3; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #1e2d41 }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #0a0e14, 0 0 0 4px #abcdef; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #3a4a5f60; border-radius: 2px; box-shadow: none; outline: 1px solid #abcdef }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #3a4a5f40; border-radius: 2px; outline: 1px solid #abcdef }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #1e2d41; outline: none }"
 `;
 
@@ -1275,13 +1275,11 @@ exports[`abyss editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23c3a2f7%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23c3a2f7%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%234ce660%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #0a5999b0; border-radius: 2px; box-shadow: none; outline: 1px solid #59d6ff }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #78112240 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #ff6b7d }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #0e4e1d50 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #4ce660 }
 .ͼ0 .cm-mergeSpacer { background: #0a1422 }
-.ͼ0 .cm-nonmatchingBracket { background-color: #780e1e80; border-radius: 2px; outline: 1px solid #ff5370 }
 .ͼ0 .cm-panel button { background-color: #0a1422; background-image: none; border: none; border-radius: 4px; color: #a3c9e9; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #0a3555; border: none; box-shadow: none; color: #a3c9e9 }
 .ͼ0 .cm-panel.cm-gotoLine { color: #a3c9e9; padding: 2px 10px }
@@ -1326,6 +1324,8 @@ exports[`abyss editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #0e4e1d50 !important; border: 1px solid #4ce66040; border-radius: 3px; color: #4ce660; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #032d4a }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #0066ff20, 0 0 0 4px #5caeff; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #0a5999b0; border-radius: 2px; box-shadow: none; outline: 1px solid #59d6ff }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #780e1e80; border-radius: 2px; outline: 1px solid #ff5370 }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #032d4a; outline: none }"
 `;
 
@@ -1944,13 +1944,11 @@ exports[`android-studio editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%237bb16d%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%237bb16d%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23e8bf6a%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #3b514d; border-radius: 2px; box-shadow: none; outline: 1px solid #4c7e68 }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #484a4a }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #e58f4b }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #294436 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #8dac7c }
 .ͼ0 .cm-mergeSpacer { background: #313335 }
-.ͼ0 .cm-nonmatchingBracket { background-color: #53383e; border-radius: 2px; outline: 1px solid #fb7d76 }
 .ͼ0 .cm-panel button { background-color: #313335; background-image: none; border: none; border-radius: 4px; color: #a9b7c6; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #404040; border: none; box-shadow: none; color: #a9b7c6 }
 .ͼ0 .cm-panel.cm-gotoLine { color: #a9b7c6; padding: 2px 10px }
@@ -1995,6 +1993,8 @@ exports[`android-studio editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #294436 !important; border: 1px solid #8dac7c40; border-radius: 3px; color: #8dac7c; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #173a66 }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #989b9e, 0 0 0 4px #282b2e; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #3b514d; border-radius: 2px; box-shadow: none; outline: 1px solid #4c7e68 }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #53383e; border-radius: 2px; outline: 1px solid #fb7d76 }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #173a66; outline: none }"
 `;
 
@@ -2613,13 +2613,11 @@ exports[`andromeda editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2359a2fe%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2359a2fe%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23ffdd80%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #db45a230; border-radius: 2px; box-shadow: none; outline: 1px solid #d679fa99 }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #78112230 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #ff5d7a }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #0f3a2440 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #a6e07a }
 .ͼ0 .cm-mergeSpacer { background: #242830 }
-.ͼ0 .cm-nonmatchingBracket { background-color: #ff405030; border-radius: 2px; outline: 1px solid #fb7586 }
 .ͼ0 .cm-panel button { background-color: #242830; background-image: none; border: none; border-radius: 4px; color: #24e3c3; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #343946; border: none; box-shadow: none; color: #24e3c3 }
 .ͼ0 .cm-panel.cm-gotoLine { color: #24e3c3; padding: 2px 10px }
@@ -2664,6 +2662,8 @@ exports[`andromeda editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #0f3a2440 !important; border: 1px solid #a6e07a40; border-radius: 3px; color: #a6e07a; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #db45a248 }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #1b1e26, 0 0 0 4px #d679fa; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #db45a230; border-radius: 2px; box-shadow: none; outline: 1px solid #d679fa99 }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #ff405030; border-radius: 2px; outline: 1px solid #fb7586 }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #db45a248; color: #ffffff; outline: none }"
 `;
 
@@ -3282,13 +3282,11 @@ exports[`basic-dark editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2361afef%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2361afef%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23ffcb6b%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #3a599140; border-radius: 2px; box-shadow: none; outline: 1px solid #d284e9a0 }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #5c1e2340 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #f07178 }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #1e462c50 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #73c991 }
 .ͼ0 .cm-mergeSpacer { background: #252529 }
-.ͼ0 .cm-nonmatchingBracket { background-color: #f47e8640; border-radius: 2px; outline: 1px solid #f47e86 }
 .ͼ0 .cm-panel button { background-color: #252529; background-image: none; border: none; border-radius: 4px; color: #e4e4e4; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #35373d; border: none; box-shadow: none; color: #e4e4e4 }
 .ͼ0 .cm-panel.cm-gotoLine { color: #e4e4e4; padding: 2px 10px }
@@ -3333,6 +3331,8 @@ exports[`basic-dark editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #1e462c50 !important; border: 1px solid #73c99140; border-radius: 3px; color: #73c991; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #3a59916f }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #1e2124, 0 0 0 4px #5c88da; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #3a599140; border-radius: 2px; box-shadow: none; outline: 1px solid #d284e9a0 }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #f47e8640; border-radius: 2px; outline: 1px solid #f47e86 }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #3a59916f; color: #e2e2e2; outline: none }"
 `;
 
@@ -3951,13 +3951,11 @@ exports[`basic-light editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%230e6d86%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%230e6d86%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23845d06%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #0c779220; border-radius: 2px; box-shadow: none; outline: 1px solid #2566aa }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #ffebe9a0 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #cf222e }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #e6ffec60 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #24783b }
 .ͼ0 .cm-mergeSpacer { background: #f0f4f8 }
-.ͼ0 .cm-nonmatchingBracket { background-color: #c6172420; border-radius: 2px; outline: 1px solid #c61724 }
 .ͼ0 .cm-panel button { background-color: #f0f4f8; background-image: none; border: none; border-radius: 4px; color: #4a5568; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #e2e8f0; border: none; box-shadow: none; color: #4a5568 }
 .ͼ0 .cm-panel.cm-gotoLine { color: #57657a; padding: 2px 10px }
@@ -4002,6 +4000,8 @@ exports[`basic-light editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #e6ffec60 !important; border: 1px solid #24783b30; border-radius: 3px; color: #24783b; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #90cdf480 }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #2566aa; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #0c779220; border-radius: 2px; box-shadow: none; outline: 1px solid #2566aa }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #c6172420; border-radius: 2px; outline: 1px solid #c61724 }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #90cdf480; color: #1a365d; outline: none }"
 `;
 
@@ -4620,13 +4620,11 @@ exports[`catppuccin-mocha editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2389b4fa%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2389b4fa%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23f9e2af%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #45475a55; border-radius: 2px; box-shadow: none; outline: 1px solid #b4befe }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #f38ba840 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #f38ba8 }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #a6e3a140 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #a6e3a1 }
 .ͼ0 .cm-mergeSpacer { background: #181825 }
-.ͼ0 .cm-nonmatchingBracket { background-color: #f38ba840; border-radius: 2px; outline: 1px solid #f38ba8 }
 .ͼ0 .cm-panel button { background-color: #313244; background-image: none; border: none; border-radius: 4px; color: #cdd6f4; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #313244; border: none; box-shadow: none; color: #cdd6f4 }
 .ͼ0 .cm-panel.cm-gotoLine { color: #cdd6f4; padding: 2px 10px }
@@ -4671,6 +4669,8 @@ exports[`catppuccin-mocha editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #a6e3a140 !important; border: 1px solid #a6e3a140; border-radius: 3px; color: #a6e3a1; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #585b7066 }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #1e1e2e, 0 0 0 4px #b4befe; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #45475a55; border-radius: 2px; box-shadow: none; outline: 1px solid #b4befe }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #f38ba840; border-radius: 2px; outline: 1px solid #f38ba8 }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #585b7066; outline: 1px solid #cba6f7 }"
 `;
 
@@ -5289,13 +5289,11 @@ exports[`cobalt2 editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2383bafe%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2383bafe%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23ffc600%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #0d3a58; border-radius: 2px; box-shadow: none; outline: 1px solid #ffc60088 }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #ee3a4333 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #fb9caf }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #3ad90033 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #a5ff90 }
 .ͼ0 .cm-mergeSpacer { background: #15232d }
-.ͼ0 .cm-nonmatchingBracket { background-color: #A2292920; border-radius: 2px; outline: 1px solid #A22929 }
 .ͼ0 .cm-panel button { background-color: #83bafe; background-image: none; border: 1px solid #0d3a58; border-radius: 4px; color: #fff; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #fea22f; border: 1px solid #0d3a58; box-shadow: none; color: #fff }
 .ͼ0 .cm-panel.cm-gotoLine { color: #b7b7b7; padding: 2px 10px }
@@ -5340,6 +5338,8 @@ exports[`cobalt2 editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #3ad90033 !important; border: 1px solid #a5ff9030; border-radius: 3px; color: #a5ff90; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #003b8b }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #193549, 0 0 0 4px #80fcff; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #0d3a58; border-radius: 2px; box-shadow: none; outline: 1px solid #ffc60088 }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #A2292920; border-radius: 2px; outline: 1px solid #A22929 }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #09478e; color: #fff; outline: none }"
 `;
 
@@ -5958,13 +5958,11 @@ exports[`forest editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%234dd0e1%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%234dd0e1%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23ffb74d%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #2c5a3a80; border-radius: 2px; box-shadow: none; outline: 1px solid #ffb74d80 }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #763c3c70 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #fd887f }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #28513a80 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #9ccc65 }
 .ͼ0 .cm-mergeSpacer { background: #233039 }
-.ͼ0 .cm-nonmatchingBracket { background-color: #5d482f80; border-radius: 2px; outline: 1px solid #fe878080 }
 .ͼ0 .cm-panel button { background-color: #233039; background-image: none; border: none; border-radius: 4px; color: #d0d8e0; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #2d3d47; border: none; box-shadow: none; color: #d0d8e0 }
 .ͼ0 .cm-panel.cm-gotoLine { color: #d0d8e0; padding: 2px 10px }
@@ -6009,6 +6007,8 @@ exports[`forest editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #28513a80 !important; border: 1px solid #9ccc6540; border-radius: 3px; color: #9ccc65; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #2c5a3a92 }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #1a2a33, 0 0 0 4px #ffb74d; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #2c5a3a80; border-radius: 2px; box-shadow: none; outline: 1px solid #ffb74d80 }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #5d482f80; border-radius: 2px; outline: 1px solid #fe878080 }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #2c5a3a92; color: #d0d8e0; outline: none }"
 `;
 
@@ -6627,13 +6627,11 @@ exports[`github-dark editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2358a6ff%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2358a6ff%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23d29922%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #3a587a75; border-radius: 2px; box-shadow: none; outline: 1px solid #4d90fe }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #f8514940 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #ff7b72 }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #2ea04350 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #7ee787 }
 .ͼ0 .cm-mergeSpacer { background: #21262d }
-.ͼ0 .cm-nonmatchingBracket { background-color: #f9758340; border-radius: 2px; outline: 1px solid #f97583 }
 .ͼ0 .cm-panel button { background-color: #21262d; background-image: none; border: none; border-radius: 4px; color: #c9d1d9; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #2c333a; border: none; box-shadow: none; color: #c9d1d9 }
 .ͼ0 .cm-panel.cm-gotoLine { color: #c9d1d9; padding: 2px 10px }
@@ -6678,6 +6676,8 @@ exports[`github-dark editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #2ea04350 !important; border: 1px solid #7ee78740; border-radius: 3px; color: #7ee787; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #032f56 }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #0d1117, 0 0 0 4px #58a6ff; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #3a587a75; border-radius: 2px; box-shadow: none; outline: 1px solid #4d90fe }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #f9758340; border-radius: 2px; outline: 1px solid #f97583 }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #032f56; outline: none }"
 `;
 
@@ -7296,13 +7296,11 @@ exports[`github-light editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23035cc3%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23035cc3%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23b08800%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #e8f0fe; border-radius: 2px; box-shadow: none; outline: 1px solid #0366d6b0 }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #ffebe980 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #c10722 }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #e6ffec80 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #0f6d31 }
 .ͼ0 .cm-mergeSpacer { background: #f8f9fa }
-.ͼ0 .cm-nonmatchingBracket { background-color: #ffeef080; border-radius: 2px; outline: 1px solid #bf1127 }
 .ͼ0 .cm-panel button { background-color: #ffffff; background-image: none; border: none; border-radius: 4px; color: #24292e; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #f5f5f5; border: none; box-shadow: none; color: #24292e }
 .ͼ0 .cm-panel.cm-gotoLine { color: #6a737d; padding: 2px 10px }
@@ -7347,6 +7345,8 @@ exports[`github-light editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #e6ffec80 !important; border: 1px solid #0f6d3130; border-radius: 3px; color: #0f6d31; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #BBDFFF }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #035cc3; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #e8f0fe; border-radius: 2px; box-shadow: none; outline: 1px solid #0366d6b0 }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #ffeef080; border-radius: 2px; outline: 1px solid #bf1127 }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #BBDFFF; color: #24292e; outline: none }"
 `;
 
@@ -7965,13 +7965,11 @@ exports[`gruvbox-dark editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%238eb1a3%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%238eb1a3%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23fabd2f%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #504945cc; border-radius: 2px; box-shadow: none; outline: 1px solid #fabd2f }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #3c1f1e80 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #fb8a77 }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #32361a80 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #b8bb26 }
 .ͼ0 .cm-mergeSpacer { background: #3c3836 }
-.ͼ0 .cm-nonmatchingBracket { background-color: #cc241d55; border-radius: 2px; outline: 1px solid #fb8a77 }
 .ͼ0 .cm-panel button { background-color: #3c3836; background-image: none; border: none; border-radius: 4px; color: #ebdbb2; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #504945; border: none; box-shadow: none; color: #ebdbb2 }
 .ͼ0 .cm-panel.cm-gotoLine { color: #ebdbb2; padding: 2px 10px }
@@ -8016,6 +8014,8 @@ exports[`gruvbox-dark editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #32361a80 !important; border: 1px solid #b8bb2640; border-radius: 3px; color: #b8bb26; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #443d39 }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #282828, 0 0 0 4px #fa8d44; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #504945cc; border-radius: 2px; box-shadow: none; outline: 1px solid #fabd2f }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #cc241d55; border-radius: 2px; outline: 1px solid #fb8a77 }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #443d39; outline: none }"
 `;
 
@@ -8634,13 +8634,11 @@ exports[`gruvbox-light editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23076678%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23076678%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23845408%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #d5c4a180; border-radius: 2px; box-shadow: none; outline: 1px solid #a63b0f }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #f7cfcf80 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #9d0006 }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #d8e5bc80 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #65600d }
 .ͼ0 .cm-mergeSpacer { background: #ebdbb2 }
-.ͼ0 .cm-nonmatchingBracket { background-color: #fb492740; border-radius: 2px; outline: 1px solid #9d0006 }
 .ͼ0 .cm-panel button { background-color: #fbf1c7; background-image: none; border: none; border-radius: 4px; color: #3c3836; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #d5c4a1; border: none; box-shadow: none; color: #3c3836 }
 .ͼ0 .cm-panel.cm-gotoLine { color: #504945; padding: 2px 10px }
@@ -8685,6 +8683,8 @@ exports[`gruvbox-light editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #d8e5bc80 !important; border: 1px solid #65600d40; border-radius: 3px; color: #65600d; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #e7d7ae }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #fbf1c7, 0 0 0 4px #a63b0f; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #d5c4a180; border-radius: 2px; box-shadow: none; outline: 1px solid #a63b0f }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #fb492740; border-radius: 2px; outline: 1px solid #9d0006 }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #e7d7ae; color: #3c3836; outline: none }"
 `;
 
@@ -9303,13 +9303,11 @@ exports[`high-contrast-dark editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2300ffff%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2300ffff%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23ffff00%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #1f1f1f; border-radius: 2px; box-shadow: none; outline: 2px solid #00ffff }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #55000060 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #ff7967 }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #00550060 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #00ff00 }
 .ͼ0 .cm-mergeSpacer { background: #000000 }
-.ͼ0 .cm-nonmatchingBracket { background-color: #33000050; border-radius: 2px; outline: 2px solid #ff7967 }
 .ͼ0 .cm-panel button { background-color: #1a1a1a; background-image: none; border: 1px solid #b0b0b0; border-radius: 4px; color: #00ffff; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #1f1f1f; border: 1px solid #00ffff; box-shadow: none; color: #00ffff }
 .ͼ0 .cm-panel.cm-gotoLine { color: #ffffff; padding: 2px 10px }
@@ -9354,6 +9352,8 @@ exports[`high-contrast-dark editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #00550060 !important; border: 1px solid #00ff00; border-radius: 3px; color: #00ff00; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #1a3865 }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #000000, 0 0 0 5px #00ffff; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #1f1f1f; border-radius: 2px; box-shadow: none; outline: 2px solid #00ffff }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #33000050; border-radius: 2px; outline: 2px solid #ff7967 }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #1a3865; outline: 2px solid #00ffff }"
 `;
 
@@ -9972,13 +9972,11 @@ exports[`high-contrast-light editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%230000ff%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%230000ff%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%238e3003%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #e0e0e0; border-radius: 2px; box-shadow: none; outline: 2px solid #095959 }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #c8000040 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #a40000 }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #00800040 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #0e5d0c }
 .ͼ0 .cm-mergeSpacer { background: #ffffff }
-.ͼ0 .cm-nonmatchingBracket { background-color: #ff000030; border-radius: 2px; outline: 2px solid #a40000 }
 .ͼ0 .cm-panel button { background-color: #f0f0f0; background-image: none; border: 2px solid #000000; border-radius: 4px; color: #0000ff; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #e0e0e0; border: 2px solid #0000ff; box-shadow: none; color: #0000ff }
 .ͼ0 .cm-panel.cm-gotoLine { color: #000000; padding: 2px 10px }
@@ -10023,6 +10021,8 @@ exports[`high-contrast-light editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #00800040 !important; border: 2px solid #0e5d0c; border-radius: 3px; color: #0e5d0c; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #9fc3fe }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #ffffff, 0 0 0 5px #0000ff; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #e0e0e0; border-radius: 2px; box-shadow: none; outline: 2px solid #095959 }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #ff000030; border-radius: 2px; outline: 2px solid #a40000 }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #9fc3fe; outline: 2px solid #0000ff }"
 `;
 
@@ -10641,13 +10641,11 @@ exports[`material-dark editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2356c8d8%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2356c8d8%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23ffad42%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #39496650; border-radius: 2px; box-shadow: none; outline: 1px solid #56c8d8 }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #4e282880 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #fc7c6e }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #1e3d2780 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #6abf69 }
 .ͼ0 .cm-mergeSpacer { background: #202325 }
-.ͼ0 .cm-nonmatchingBracket { background-color: #fc7c6e40; border-radius: 2px; outline: 1px solid #fc7c6e }
 .ͼ0 .cm-panel button { background-color: #505d64; background-image: none; border: none; border-radius: 4px; color: #bdbdbd; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #606f7a; border: none; box-shadow: none; color: #bdbdbd }
 .ͼ0 .cm-panel.cm-gotoLine { color: #bdbdbd; padding: 2px 10px }
@@ -10692,6 +10690,8 @@ exports[`material-dark editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #1e3d2780 !important; border: 1px solid #6abf6940; border-radius: 3px; color: #6abf69; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #ffffff1c }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #212121, 0 0 0 4px #56c8d8; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #39496650; border-radius: 2px; box-shadow: none; outline: 1px solid #56c8d8 }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #fc7c6e40; border-radius: 2px; outline: 1px solid #fc7c6e }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #ffffff1c; outline: none }"
 `;
 
@@ -11310,13 +11310,11 @@ exports[`material-light editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2315717f%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2315717f%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2395590e%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #DDEEFF80; border-radius: 2px; box-shadow: none; outline: 1px solid #15717f }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #ffebe980 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #d73a49 }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #e6ffed80 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #28a745 }
 .ͼ0 .cm-mergeSpacer { background: #f5f5f5 }
-.ͼ0 .cm-nonmatchingBracket { background-color: #ce0f0e20; border-radius: 2px; outline: 1px solid #ce0f0e }
 .ͼ0 .cm-panel button { background-color: #f5f5f5; background-image: none; border: none; border-radius: 4px; color: #212121; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #CFD8DC; border: none; box-shadow: none; color: #212121 }
 .ͼ0 .cm-panel.cm-gotoLine { color: #212121; padding: 2px 10px }
@@ -11361,6 +11359,8 @@ exports[`material-light editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #e6ffed80 !important; border: 1px solid #28a74530; border-radius: 3px; color: #28a745; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #d7e8f9 }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #15717f; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #DDEEFF80; border-radius: 2px; box-shadow: none; outline: 1px solid #15717f }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #ce0f0e20; border-radius: 2px; outline: 1px solid #ce0f0e }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #d7e8f9; outline: none }"
 `;
 
@@ -11979,13 +11979,11 @@ exports[`material-ocean editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2382AAFF%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2382AAFF%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23FFCB6B%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #39496650; border-radius: 2px; box-shadow: none; outline: 1px solid #82AAFF }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #3b1c2480 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #FF5370 }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #13343a80 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #80CBC4 }
 .ͼ0 .cm-mergeSpacer { background: #151825 }
-.ͼ0 .cm-nonmatchingBracket { background-color: #ff537055; border-radius: 2px; outline: 1px solid #FF5370 }
 .ͼ0 .cm-panel button { background-color: #151825; background-image: none; border: none; border-radius: 4px; color: #9599a8; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: rgba(113, 124, 180, 0.2); border: none; box-shadow: none; color: #9599a8 }
 .ͼ0 .cm-panel.cm-gotoLine { color: #9599a8; padding: 2px 10px }
@@ -12030,6 +12028,8 @@ exports[`material-ocean editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #13343a80 !important; border: 1px solid #80CBC440; border-radius: 3px; color: #80CBC4; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #717cb430 }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #0F111A, 0 0 0 4px #89DDFF; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #39496650; border-radius: 2px; box-shadow: none; outline: 1px solid #82AAFF }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #ff537055; border-radius: 2px; outline: 1px solid #FF5370 }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #717cb430; outline: none }"
 `;
 
@@ -12648,13 +12648,11 @@ exports[`monokai editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2366D9EF%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2366D9EF%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23FD971F%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #75715E55; border-radius: 2px; box-shadow: none; outline: 1px solid #66D9EF }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #4d393980 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #ff809d }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #3d4d3880 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #A6E22E }
 .ͼ0 .cm-mergeSpacer { background: #414339 }
-.ͼ0 .cm-nonmatchingBracket { background-color: #f9267240; border-radius: 2px; outline: 1px solid #fd867e }
 .ͼ0 .cm-panel button { background-color: #34352f; background-image: none; border: none; border-radius: 4px; color: #f8f8f2; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #49483E; border: none; box-shadow: none; color: #f8f8f2 }
 .ͼ0 .cm-panel.cm-gotoLine { color: #f8f8f2; padding: 2px 10px }
@@ -12699,6 +12697,8 @@ exports[`monokai editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #3d4d3880 !important; border: 1px solid #A6E22E40; border-radius: 3px; color: #A6E22E; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #3f3e35 }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #272822, 0 0 0 4px #66D9EF; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #75715E55; border-radius: 2px; box-shadow: none; outline: 1px solid #66D9EF }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #f9267240; border-radius: 2px; outline: 1px solid #fd867e }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #3f3e35; outline: none }"
 `;
 
@@ -13317,13 +13317,11 @@ exports[`nord editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%239abbdc%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%239abbdc%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23ebcb8b%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #4c566a55; border-radius: 2px; box-shadow: none; outline: 1px solid #88c0d0 }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #4a393a80 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #fb9ea4 }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #3b4a3880 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #a5c08e }
 .ͼ0 .cm-mergeSpacer { background: #252a33 }
-.ͼ0 .cm-nonmatchingBracket { background-color: #fb9ea440; border-radius: 2px; outline: 1px solid #d30102 }
 .ͼ0 .cm-panel button { background-color: #3b4252; background-image: none; border: none; border-radius: 4px; color: #d8dee9; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #434c5e; border: none; box-shadow: none; color: #d8dee9 }
 .ͼ0 .cm-panel.cm-gotoLine { color: #d8dee9; padding: 2px 10px }
@@ -13368,6 +13366,8 @@ exports[`nord editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #3b4a3880 !important; border: 1px solid #a5c08e40; border-radius: 3px; color: #a5c08e; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #40495b }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #2e3440, 0 0 0 4px #88c0d0; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #4c566a55; border-radius: 2px; box-shadow: none; outline: 1px solid #88c0d0 }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #fb9ea440; border-radius: 2px; outline: 1px solid #d30102 }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #40495b; outline: none }"
 `;
 
@@ -13986,13 +13986,11 @@ exports[`palenight editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2382AAFF%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2382AAFF%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23FFCB6B%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #2E3248; border-radius: 2px; box-shadow: none; outline: 1px solid #82AAFF }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #3e2e3180 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #fe7f8d }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #2c3c2e80 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #C3E88D }
 .ͼ0 .cm-mergeSpacer { background: #202331 }
-.ͼ0 .cm-nonmatchingBracket { background-color: #fe7f8d40; border-radius: 2px; outline: 1px solid #fe7f8d }
 .ͼ0 .cm-panel button { background-color: #343A50; background-image: none; border: none; border-radius: 4px; color: #adb4d5; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #3A4058; border: none; box-shadow: none; color: #adb4d5 }
 .ͼ0 .cm-panel.cm-gotoLine { color: #adb4d5; padding: 2px 10px }
@@ -14037,6 +14035,8 @@ exports[`palenight editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #2c3c2e80 !important; border: 1px solid #C3E88D40; border-radius: 3px; color: #C3E88D; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #3b385d }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #292D3E, 0 0 0 4px #82AAFF; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #2E3248; border-radius: 2px; box-shadow: none; outline: 1px solid #82AAFF }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #fe7f8d40; border-radius: 2px; outline: 1px solid #fe7f8d }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #3b385d; outline: none }"
 `;
 
@@ -14655,13 +14655,11 @@ exports[`solarized-dark editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2345a5ee%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2345a5ee%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23c49823%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #586e7540; border-radius: 2px; box-shadow: none; outline: 1px solid #45a5ee }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #dc322f20 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #fb7569 }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #2aa19820 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #93a823 }
 .ͼ0 .cm-mergeSpacer { background: #00252f }
-.ͼ0 .cm-nonmatchingBracket { background-color: #fb756940; border-radius: 2px; outline: 1px solid #fb7565 }
 .ͼ0 .cm-panel button { background-color: #073642; background-image: none; border: none; border-radius: 4px; color: #a0afaf; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #99eeff0f; border: none; box-shadow: none; color: #a0afaf }
 .ͼ0 .cm-panel.cm-gotoLine { color: #91a2a4; padding: 2px 10px }
@@ -14706,6 +14704,8 @@ exports[`solarized-dark editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #2aa19820 !important; border: 1px solid #93a82340; border-radius: 3px; color: #93a823; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #02b8ff1d }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #002b36, 0 0 0 4px #45a5ee; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #586e7540; border-radius: 2px; box-shadow: none; outline: 1px solid #45a5ee }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #fb756940; border-radius: 2px; outline: 1px solid #fb7565 }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #02b8ff1d; outline: none }"
 `;
 
@@ -15324,13 +15324,11 @@ exports[`solarized-light editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%230a66a1%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%230a66a1%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%237c5d05%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #93a1a140; border-radius: 2px; box-shadow: none; outline: 1px solid #0a66a1 }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #dc322f20 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #c40e18 }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #85990020 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #5a6804 }
 .ͼ0 .cm-mergeSpacer { background: #dfd9c8 }
-.ͼ0 .cm-nonmatchingBracket { background-color: #c40e1840; border-radius: 2px; outline: 1px solid #c50f0a }
 .ͼ0 .cm-panel button { background-color: #f0e9d7; background-image: none; border: none; border-radius: 4px; color: #50656d; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #cceeff7a; border: none; box-shadow: none; color: #50656d }
 .ͼ0 .cm-panel.cm-gotoLine { color: #50656d; padding: 2px 10px }
@@ -15375,6 +15373,8 @@ exports[`solarized-light editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #85990020 !important; border: 1px solid #5a680440; border-radius: 3px; color: #5a6804; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #fed996 }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #fdf6e3, 0 0 0 4px #0a66a1; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #93a1a140; border-radius: 2px; box-shadow: none; outline: 1px solid #0a66a1 }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #c40e1840; border-radius: 2px; outline: 1px solid #c50f0a }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #fed996; outline: none }"
 `;
 
@@ -15993,13 +15993,11 @@ exports[`synthwave-84 editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2336f9f6%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2336f9f6%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23fede5d%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #34294f88; border-radius: 2px; box-shadow: 0 0 8px #72f1b840; outline: 1px solid #72f1b8 }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #fe445030 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #fa7473 }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #72f1b830 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #72f1b8 }
 .ͼ0 .cm-mergeSpacer { background: #241b2f }
-.ͼ0 .cm-nonmatchingBracket { background-color: #fa747340; border-radius: 2px; outline: 1px solid #fa7473 }
 .ͼ0 .cm-panel button { background-color: #2a2139; background-image: none; border: none; border-radius: 4px; color: #72f1b8; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #34294f; border: none; box-shadow: 0 0 8px #72f1b8; color: #72f1b8 }
 .ͼ0 .cm-panel.cm-gotoLine { color: #ffffff; padding: 2px 10px }
@@ -16044,6 +16042,8 @@ exports[`synthwave-84 editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #72f1b830 !important; border: 1px solid #72f1b840; border-radius: 3px; color: #72f1b8; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #3a2f56 }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #262335, 0 0 0 4px #ff7edb; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #34294f88; border-radius: 2px; box-shadow: 0 0 8px #72f1b840; outline: 1px solid #72f1b8 }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #fa747340; border-radius: 2px; outline: 1px solid #fa7473 }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #3a2f56; outline: none }"
 `;
 
@@ -16662,13 +16662,11 @@ exports[`tokyo-night-day editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23015c7c%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23015c7c%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23854403%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #0e639c20; border-radius: 2px; box-shadow: none; outline: 1px solid #015c7c }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #f52a6520 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #ab0640 }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #58753920 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #425e22 }
 .ͼ0 .cm-mergeSpacer { background: #d5d6db }
-.ͼ0 .cm-nonmatchingBracket { background-color: #f52a6520; border-radius: 2px; outline: 1px solid #ab0640 }
 .ͼ0 .cm-panel button { background-color: #e9e9ec; background-image: none; border: none; border-radius: 4px; color: #1f44a1; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #d5d6db; border: 1px solid #99a7df; box-shadow: none; color: #1f44a1 }
 .ͼ0 .cm-panel.cm-gotoLine { color: #1f44a1; padding: 2px 10px }
@@ -16713,6 +16711,8 @@ exports[`tokyo-night-day editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #58753920 !important; border: 1px solid #425e2240; border-radius: 3px; color: #425e22; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #99a7df66 }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #e1e2e7, 0 0 0 4px #015c7c; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #0e639c20; border-radius: 2px; box-shadow: none; outline: 1px solid #015c7c }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #f52a6520; border-radius: 2px; outline: 1px solid #ab0640 }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #99a7df66; outline: none }"
 `;
 
@@ -17331,13 +17331,11 @@ exports[`tokyo-night-storm editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%232ac3de%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%232ac3de%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23ff9e64%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #3d59a150; border-radius: 2px; box-shadow: none; outline: 1px solid #7aa2f7 }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #4a393a80 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #fb7991 }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #3b4a3880 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #9ece6a }
 .ͼ0 .cm-mergeSpacer { background: #282e44 }
-.ͼ0 .cm-nonmatchingBracket { background-color: #fb799120; border-radius: 2px; outline: 1px solid #fb7991 }
 .ͼ0 .cm-panel button { background-color: #282e44; background-image: none; border: none; border-radius: 4px; color: #c0caf5; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #1f2335; border: none; box-shadow: none; color: #c0caf5 }
 .ͼ0 .cm-panel.cm-gotoLine { color: #c0caf5; padding: 2px 10px }
@@ -17382,6 +17380,8 @@ exports[`tokyo-night-storm editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #3b4a3880 !important; border: 1px solid #9ece6a40; border-radius: 3px; color: #9ece6a; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #6f7bb630 }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #24283b, 0 0 0 4px #7aa2f7; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #3d59a150; border-radius: 2px; box-shadow: none; outline: 1px solid #7aa2f7 }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #fb799120; border-radius: 2px; outline: 1px solid #fb7991 }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #6f7bb630; outline: none }"
 `;
 
@@ -18000,13 +18000,11 @@ exports[`volcano editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%237df3f7%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%237df3f7%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23d47b3c%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #ff550040; border-radius: 2px; box-shadow: none; outline: 1px solid #f95d54 }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #750000a0 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #f95d54 }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #2a4a0080 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #9df39f }
 .ͼ0 .cm-mergeSpacer { background: #680000 }
-.ͼ0 .cm-nonmatchingBracket { background-color: #f95d5440; border-radius: 2px; outline: 1px solid #ffffff }
 .ͼ0 .cm-panel button { background-color: #4a0000; background-image: none; border: none; border-radius: 4px; color: #F8F8F8; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #750000; border: none; box-shadow: 0 0 4px #ff550080; color: #F8F8F8 }
 .ͼ0 .cm-panel.cm-gotoLine { color: #F8F8F8; padding: 2px 10px }
@@ -18051,6 +18049,8 @@ exports[`volcano editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #2a4a0080 !important; border: 1px solid #9df39f40; border-radius: 3px; color: #9df39f; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #7500009c }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #390000, 0 0 0 4px #f95d54; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #ff550040; border-radius: 2px; box-shadow: none; outline: 1px solid #f95d54 }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #f95d5440; border-radius: 2px; outline: 1px solid #ffffff }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #7500009c; outline: none }"
 `;
 
@@ -18669,13 +18669,11 @@ exports[`vscode-dark editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2354a1fd%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2354a1fd%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23d7ba7d%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #ffffff15; border-radius: 2px; box-shadow: none; outline: 1px solid #5fa5df99 }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #4b1c1c80 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #f14c4c }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #1e3f1e80 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #6cc26f }
 .ͼ0 .cm-mergeSpacer { background: #252526 }
-.ͼ0 .cm-nonmatchingBracket { background-color: #fd746d40; border-radius: 2px; outline: 1px solid #fd746d }
 .ͼ0 .cm-panel button { background-color: #2d2d30; background-image: none; border: 1px solid #2d2d30; border-radius: 4px; color: #d4d4d4; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #3a3a3a; border: 1px solid #9f9f9f80; box-shadow: none; color: #d4d4d4 }
 .ͼ0 .cm-panel.cm-gotoLine { color: #d4d4d4; padding: 2px 10px }
@@ -18720,6 +18718,8 @@ exports[`vscode-dark editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #1e3f1e80 !important; border: 1px solid #6cc26f40; border-radius: 3px; color: #6cc26f; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #264f7889 }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #9f9f9f; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #ffffff15; border-radius: 2px; box-shadow: none; outline: 1px solid #5fa5df99 }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #fd746d40; border-radius: 2px; outline: 1px solid #fd746d }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #264f7889; outline: none }"
 `;
 
@@ -19338,13 +19338,11 @@ exports[`vscode-light editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%230763a4%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%230763a4%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23bf8803%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #007acc20; border-radius: 2px; box-shadow: none; outline: 1px solid #007accd0 }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #ffebec }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #bf1404 }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #ddfbe0 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #22863a }
 .ͼ0 .cm-mergeSpacer { background: #f3f3f3 }
-.ͼ0 .cm-nonmatchingBracket { background-color: #bf140420; border-radius: 2px; outline: 1px solid #bf1404 }
 .ͼ0 .cm-panel button { background-color: #ffffff; background-image: none; border: 1px solid #d6d6d6; border-radius: 4px; color: #383a42; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #e8e8e8; border: 1px solid #5f5f5f80; box-shadow: none; color: #383a42 }
 .ͼ0 .cm-panel.cm-gotoLine { color: #383a42; padding: 2px 10px }
@@ -19389,6 +19387,8 @@ exports[`vscode-light editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #ddfbe0 !important; border: 1px solid #22863a40; border-radius: 3px; color: #22863a; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #bddeff }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #5f5f5f; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #007acc20; border-radius: 2px; box-shadow: none; outline: 1px solid #007accd0 }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #bf140420; border-radius: 2px; outline: 1px solid #bf1404 }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #bddeff; outline: none }"
 `;
 
@@ -20007,13 +20007,11 @@ exports[`catppuccin-latte editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%230450de%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%230450de%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23865201%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #bcc0cc80; border-radius: 2px; box-shadow: none; outline: 1px solid #4451c2 }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #d20f3926 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #bd0231 }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #40a02b26 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #1b6c02 }
 .ͼ0 .cm-mergeSpacer { background: #e6e9ef }
-.ͼ0 .cm-nonmatchingBracket { background-color: #d20f3926; border-radius: 2px; outline: 1px solid #bd0231 }
 .ͼ0 .cm-panel button { background-color: #ccd0da; background-image: none; border: none; border-radius: 4px; color: #4c4f69; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #ccd0da; border: none; box-shadow: none; color: #4c4f69 }
 .ͼ0 .cm-panel.cm-gotoLine { color: #4c4f69; padding: 2px 10px }
@@ -20058,6 +20056,8 @@ exports[`catppuccin-latte editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #40a02b26 !important; border: 1px solid #1b6c0240; border-radius: 3px; color: #1b6c02; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #acb0be66 }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #eff1f5, 0 0 0 4px #4451c2; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #bcc0cc80; border-radius: 2px; box-shadow: none; outline: 1px solid #4451c2 }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #d20f3926; border-radius: 2px; outline: 1px solid #bd0231 }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #acb0be66; outline: 1px solid #7c26e0 }"
 `;
 
@@ -20676,13 +20676,11 @@ exports[`dracula editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23bd93f9%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%238be9fd%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23ffb86c%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #44475a80; border-radius: 2px; box-shadow: none; outline: 1px solid #50fa7b }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #ff7d7726 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #ff7d77 }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #50fa7b26 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #50fa7b }
 .ͼ0 .cm-mergeSpacer { background: #21222c }
-.ͼ0 .cm-nonmatchingBracket { background-color: #ff7d7740; border-radius: 2px; outline: 1px solid #ff7d77 }
 .ͼ0 .cm-panel button { background-color: #44475a; background-image: none; border: none; border-radius: 4px; color: #f8f8f2; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #92a4d9; border: none; box-shadow: none; color: #f8f8f2 }
 .ͼ0 .cm-panel.cm-gotoLine { color: #f8f8f2; padding: 2px 10px }
@@ -20727,6 +20725,8 @@ exports[`dracula editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #50fa7b26 !important; border: 1px solid #50fa7b40; border-radius: 3px; color: #50fa7b; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #44475a8c }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #282a36, 0 0 0 4px #bd93f9; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #44475a80; border-radius: 2px; box-shadow: none; outline: 1px solid #50fa7b }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #ff7d7740; border-radius: 2px; outline: 1px solid #ff7d77 }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #44475a8c; outline: none }"
 `;
 
@@ -21345,13 +21345,11 @@ exports[`one-dark editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2356b6c2%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%2361afef%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23e5c07b%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #bad0f847; border-radius: 2px; box-shadow: none; outline: 1px solid #abb2bf }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #f9828a26 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #f9828a }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #98c37926 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #98c379 }
 .ͼ0 .cm-mergeSpacer { background: #21252b }
-.ͼ0 .cm-nonmatchingBracket { background-color: #f9828a40; border-radius: 2px; outline: 1px solid #f9828a }
 .ͼ0 .cm-panel button { background-color: #353b45; background-image: none; border: none; border-radius: 4px; color: #abb2bf; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #363c49; border: none; box-shadow: none; color: #abb2bf }
 .ͼ0 .cm-panel.cm-gotoLine { color: #abb2bf; padding: 2px 10px }
@@ -21396,6 +21394,8 @@ exports[`one-dark editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #98c37926 !important; border: 1px solid #98c37940; border-radius: 3px; color: #98c379; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #363c49 }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #282c34, 0 0 0 4px #61afef; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #bad0f847; border-radius: 2px; box-shadow: none; outline: 1px solid #abb2bf }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #f9828a40; border-radius: 2px; outline: 1px solid #f9828a }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #363c49; outline: none }"
 `;
 
@@ -22014,13 +22014,11 @@ exports[`rose-pine-dawn editor UI rules 1`] = `
 .ͼ0 .cm-lintRange-hint { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%236d5784%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-info { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23286873%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
 .ͼ0 .cm-lintRange-warning { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="6" height="3">%3Cpath%20d%3D%22m0%202.5%20l2%20-1.5%20l1%200%20l2%201.5%20l1%200%22%20stroke%3D%22%23885501%22%20fill%3D%22none%22%20stroke-width%3D%22.7%22%2F%3E</svg>') }
-.ͼ0 .cm-matchingBracket { background-color: #dfdad9; border-radius: 2px; box-shadow: none; outline: 1px solid #625e6e }
 .ͼ0 .cm-merge-a .cm-changedLine { background-color: #95475e26 }
 .ͼ0 .cm-merge-a .cm-changedLineGutter { background: #95475e }
 .ͼ0 .cm-merge-b .cm-changedLine { background-color: #28687326 }
 .ͼ0 .cm-merge-b .cm-changedLineGutter { background: #286873 }
 .ͼ0 .cm-mergeSpacer { background: #fffaf3 }
-.ͼ0 .cm-nonmatchingBracket { background-color: #95475e26; border-radius: 2px; outline: 1px solid #95475e }
 .ͼ0 .cm-panel button { background-color: #f2e9e1; background-image: none; border: none; border-radius: 4px; color: #575279; padding: 2px 10px }
 .ͼ0 .cm-panel button:hover { background-color: #dfdad9; border: none; box-shadow: none; color: #575279 }
 .ͼ0 .cm-panel.cm-gotoLine { color: #575279; padding: 2px 10px }
@@ -22065,6 +22063,8 @@ exports[`rose-pine-dawn editor UI rules 1`] = `
 .ͼ0 ins.cm-insertedLine:not(:has(.cm-changedText)) { background-color: #28687326 !important; border: 1px solid #28687340; border-radius: 3px; color: #286873; padding: 1px 3px; text-decoration: none }
 .ͼ0:not(.cm-focused) .cm-selectionBackground { background-color: #dfdad9 }
 .ͼ0.cm-focused { box-shadow: 0 0 0 2px #faf4ed, 0 0 0 4px #6d5784; outline: 2px solid transparent }
+.ͼ0.cm-focused .cm-matchingBracket { background-color: #dfdad9; border-radius: 2px; box-shadow: none; outline: 1px solid #625e6e }
+.ͼ0.cm-focused .cm-nonmatchingBracket { background-color: #95475e26; border-radius: 2px; outline: 1px solid #95475e }
 .ͼ0.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground { background-color: #dfdad9; outline: none }"
 `;
 

@@ -308,7 +308,7 @@ function uiChecks(extension: Extension): ContrastCheck[] {
   };
 
   check('cursor', colorOf(ruleFor(css, '.cm-cursor'), 'border-left-color'), lineSurfaces);
-  check('matching bracket outline', outlineColor(ruleFor(css, '.cm-matchingBracket')), lineSurfaces);
+  check('matching bracket outline', outlineColor(ruleFor(css, '&.cm-focused .cm-matchingBracket')), lineSurfaces);
 
   // The current search match is indicated by its fill or its outline; one of them must stand out.
   const selected = ruleFor(css, '.cm-searchMatch.cm-searchMatch-selected');
