@@ -21,7 +21,7 @@
       "devDependencies": {
         "@biomejs/biome": "2.6.10",
         "@codemirror/buildhelper": "^1.0.2",
-        "@codemirror/view": "6.44.2",
+        "@codemirror/view": "6.44.5",
         "@fsegurai/manifest-generator": "^1.2.1",
         "@lezer/highlight": "1.2.5",
         "@types/bun": "^1.4.5",
